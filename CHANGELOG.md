@@ -4,6 +4,15 @@ New versions of the Agent Review Center managed solution, newest first. Download
 [Releases](https://github.com/microsoft/AI-Solution-Review/releases). To upgrade, see
 [Upgrade to a new version](guides/install.md#upgrade-to-a-new-version).
 
+## 20261125.2
+
+- **File:** `AgentReviewCenter_20261125.2_managed.zip` (2.0 MB)
+- **SHA-256:** `2ACFE0435D5BBD67F29A34DB4A49ECE42316929C2877197F36B4B5C4E0938243`
+
+Updated the managed solution package to version `20261125.2` and the website's alternative ZIP
+downloads to match. Microsoft Marketplace remains the primary installation route.
+For manual installation or upgrade, follow the [install guide](guides/install.md).
+
 ## 20261119.2
 
 - **File:** `AgentReviewCenter_20261119.2_managed.zip` (2.0 MB)

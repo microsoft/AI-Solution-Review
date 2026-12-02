@@ -45,10 +45,10 @@ Platform environment in your own tenant.
 
 | | |
 |---|---|
-| **Latest version** | `20261119.2` — see the [changelog](CHANGELOG.md) |
-| **File** | [`AgentReviewCenter_20261119.2_managed.zip`](AgentReviewCenter_20261119.2_managed.zip) (2.0 MB) |
-| **Download** | [Latest release](https://github.com/microsoft/AI-Solution-Review/releases/latest) · [Direct download](https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261119.2_managed.zip) |
-| **SHA-256** | `EC4AD5B5ECC1835D18AA54AD08577EA56303D3EE368BB90E64B06F6031186DA1` |
+| **Latest version** | `20261125.2` — see the [changelog](CHANGELOG.md) |
+| **File** | [`AgentReviewCenter_20261125.2_managed.zip`](AgentReviewCenter_20261125.2_managed.zip) (2.0 MB) |
+| **Download** | [Latest release](https://github.com/microsoft/AI-Solution-Review/releases/latest) · [Direct download](https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip) |
+| **SHA-256** | `2ACFE0435D5BBD67F29A34DB4A49ECE42316929C2877197F36B4B5C4E0938243` |
 
 Import the `.zip` as-is — do not extract it. Get the [prerequisites](guides/prerequisites.md) in
 place first, then follow the [install guide](guides/install.md).

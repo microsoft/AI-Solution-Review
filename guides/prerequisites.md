@@ -116,7 +116,7 @@ add all three to the allowed list.
 
 | Who | What they need |
 |---|---|
-| **The person who installs the solution** | **System Administrator** in the environment where the Agent Review Center runs, to import the solution and run its one-time setup app. |
+| **The person who installs the solution** | **System Administrator** in the environment where the Agent Review Center runs, to import the solution and open Agent Review Center. |
 | **Each reviewer** | All of: **Environment Maker**, **Bot Viewer**, and **Bot Transcript Viewer**. |
 
 Transcript access is

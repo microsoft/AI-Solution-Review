@@ -9,7 +9,7 @@ The customer-facing landing page for the Agent Review Program, published with Gi
 | Path | What it is |
 |---|---|
 | `index.html` | The landing page: quick navigation, hero, *The program and the tool*, overview video, how the program runs, what Agent Review Center is, screenshot gallery, install summary, what you need to bring, nominate, contact. |
-| `install.html` | Installation guide: a featured Microsoft Marketplace card followed by nine individually collapsible steps from *Before you start* to *Upgrade or uninstall*. |
+| `install.html` | Installation guide: a featured solution ZIP download card followed by nine individually collapsible steps from *Before you start* to *Upgrade or uninstall*. |
 | `faq.html` | FAQ: program, Agent Review Center, installation, transcripts, results, and updates questions, plus frequently encountered setup errors, each collapsible. |
 | `styles.css` | All styling. Fluent-flavoured tokens, forced dark, responsive, reduced-motion and print aware. |
 | `main.js` | Progressive enhancement: scroll-reveals sections, adds a hairline to the stuck header, highlights the current quick-navigation link, opens a disclosure when a link points inside it, adds FAQ and installation-guide expand/collapse controls, and opens every collapsed `<details>` while printing. The site is fully readable and navigable without it. |
@@ -61,18 +61,17 @@ When the team gets a shared mailbox, search `docs/` for `serenaxie@microsoft.com
 occurrence. The address is shown as visible text as well as a link, because `mailto:` does nothing on
 machines without a default mail app.
 
-## Microsoft Marketplace
+## Solution download
 
 The primary Agent Review Center calls to action (`index.html` `#install`, and the centered featured
-card near the top of `install.html` at `#download`) link to the official Microsoft Marketplace
-listing:
-`https://marketplace.microsoft.com/en-us/product/microsoftpowercatarch.agentreviewprogram`.
+card near the top of `install.html` at `#download`) download the current managed solution ZIP.
+Keep these ZIP links, version, and size aligned with the repository's
+[download table](../README.md#download), and link there for the SHA-256 checksum.
+Do not link customers to Marketplace while its listing is out of date.
 
-Keep the listing title and publisher aligned with Marketplace: **Agent Review Center**, published by
-**Microsoft Corp - Power CAT**. Marketplace remains the primary installation route. Both download
-cards also offer the current managed solution ZIP as an alternative, with its version, size, and a
-link to the manual installation guide. Keep these ZIP links and version details aligned with the
-repository's [download table](../README.md#download); the featured card links there for the SHA-256.
+After importing the solution, customers open **Agent Review Center** directly. Do not instruct
+them to run **Copilot Agent Kit Installer** first. Keep installation, upgrade, FAQ, and
+troubleshooting instructions aligned with this flow.
 
 ## Dark only, on purpose
 
@@ -110,7 +109,7 @@ In both document order and quick navigation, *What you need to bring* must lead 
 
 ## Installation guide
 
-`install.html` is the customer installation guide. Keep the Microsoft Marketplace card centered and
+`install.html` is the customer installation guide. Keep the solution ZIP download card centered and
 prominent near the top. The guide is organized as nine native `<details class="install-step">` disclosures,
 collapsed by default. Each summary has the exact step title plus abbreviated *Who* and *When*
 context; the open body keeps the full *Who / When / Done when* summary and *Check it worked* box.

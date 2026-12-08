@@ -61,10 +61,10 @@ place first, then follow the [install guide](guides/install.md).
    it on can be analyzed.
 3. **[Import the solution](guides/install.md#3-import-the-solution)** into the environment that holds
    the agents you want reviewed.
-4. **[Run the setup app once](guides/install.md#4-run-the-setup-app-once)** to connect the solution
-   and start its review workflow.
-5. **[Open the Agent Review Center](guides/install.md#5-clear-the-readiness-checklist)**, clear the
-   readiness checklist, and select **Add review**. See [Run a review](guides/run-a-review.md).
+4. **[Open Agent Review Center directly](guides/install.md#4-open-agent-review-center)** after import.
+   You do not need to run Copilot Agent Kit Installer first.
+5. **[Clear the readiness checklist](guides/install.md#5-clear-the-readiness-checklist)** and select
+   **Add review**. See [Run a review](guides/run-a-review.md).
 
 ---
 

@@ -92,11 +92,10 @@ in the same environment as the agent.
 No. Transcript recording is not retroactive — only conversations after it was turned on are
 recorded. This is why we ask you to [turn it on early](prerequisites.md#turn-on-transcripts-early).
 
-### Why is the setup app called "Copilot Agent Kit Installer"?
+### Do I need to run Copilot Agent Kit Installer first?
 
-That is the name of the one-time setup app included in the solution. It connects the Agent Review
-Center's connections and starts its review workflow. See
-[Run the setup app once](install.md#4-run-the-setup-app-once).
+No. After importing the managed solution, open **Agent Review Center** directly and use its
+readiness checklist. See [Open Agent Review Center](install.md#4-open-agent-review-center).
 
 ## Reviews and results
 

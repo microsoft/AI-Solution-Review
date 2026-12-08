@@ -63,24 +63,23 @@
       </p>
       <p class="pagehead__body">
         Agent Review Center is a managed Power Platform solution that you add to an environment in your
-        own tenant from Microsoft Marketplace. If you are in the Agent Review Program, you install it
+        own tenant by importing the managed solution ZIP. If you are in the Agent Review Program, you install it
         together with Microsoft experts in Session&nbsp;1. Getting steps 1 to 3 done beforehand makes
         that session much smoother.
       </p>
 
-      <!-- Same Marketplace listing as the overview page. Keep both links in sync. -->
+      <!-- Same solution ZIP as the overview page. Keep both links in sync. -->
       <div class="download-card download-card--featured" id="download" aria-labelledby="download-h">
         <div class="download-card__text">
-          <p class="download-card__eyebrow">Microsoft Marketplace</p>
+          <p class="download-card__eyebrow">Managed solution download</p>
           <h2 class="download-card__title" id="download-h">Get Agent Review Center</h2>
-          <p class="download-card__meta">Free &middot; Published by Microsoft Corp - Power CAT</p>
-          <p class="download-card__note">Select <strong>Get it now</strong>, sign in, and follow the prompts to install the managed solution in your target environment.</p>
-          <p class="download-card__note">Alternatively, download the managed solution ZIP, version 20261125.2 (2.0 MB), and follow the <a href="https://github.com/microsoft/AI-Solution-Review/blob/main/guides/install.md">manual installation guide</a>. Import the ZIP as-is; do not extract it. See the <a href="https://github.com/microsoft/AI-Solution-Review#download">repository download details</a> for its SHA-256 checksum.</p>
+          <p class="download-card__meta">Version 20261125.2 &middot; 2.0 MB</p>
+          <p class="download-card__note">Download the managed solution ZIP and <a href="#import-solution">import it in Power Apps</a>. Import the ZIP as-is; do not extract it. Then open Agent Review Center directly, without running Copilot Agent Kit Installer first.</p>
+          <p class="download-card__note">See the <a href="https://github.com/microsoft/AI-Solution-Review#download">repository download details</a> for the SHA-256 checksum.</p>
         </div>
         <div class="download-card__actions">
           <a class="btn btn--primary btn--lg"
-             href="https://marketplace.microsoft.com/en-us/product/microsoftpowercatarch.agentreviewprogram">Open Microsoft Marketplace</a>
-          <a class="btn btn--ghost" href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip">Download solution ZIP</a>
+             href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip">Download solution ZIP</a>
         </div>
       </div>
     </div>
@@ -158,7 +157,7 @@
                 <td data-label="Who can do it">Power Platform admin. Environment admins can&rsquo;t edit tenant-level policies.</td>
               </tr>
               <tr>
-                <th scope="row">Import the solution, run the setup app, check the flows</th>
+                <th scope="row">Import the solution, open Agent Review Center, check the flows</th>
                 <td data-label="Who can do it">System Administrator</td>
               </tr>
               <tr>
@@ -333,7 +332,7 @@
           <h3 class="phase__title" id="import-solution-h">
             <span class="step-num" aria-hidden="true">4</span>
             <span class="phase__summary-copy">
-              <span class="phase__summary-title">Get Agent Review Center from Marketplace</span>
+              <span class="phase__summary-title">Import the managed solution</span>
               <span class="phase__summary-meta"><span><strong>Who:</strong> System Administrator</span><span><strong>When:</strong> After steps 2 and 3</span></span>
             </span>
             <span class="phase__summary-action" aria-hidden="true">
@@ -352,12 +351,13 @@
           <dt>Done when</dt><dd>Agent Review Center and its managed solution appear in the target environment.</dd>
         </dl>
 
-        <h4>Install from Microsoft Marketplace</h4>
+        <h4>Import in Power Apps</h4>
         <ol class="procedure">
-          <li>Open the <a href="https://marketplace.microsoft.com/en-us/product/microsoftpowercatarch.agentreviewprogram">Agent Review Center listing in Microsoft Marketplace</a>, and confirm that the publisher is <strong>Microsoft Corp - Power CAT</strong>.</li>
-          <li>Select <strong>Get it now</strong>, then sign in with the System Administrator account you chose for the target environment.</li>
-          <li>Follow the Marketplace prompts, choose the target installation environment, and start the installation.</li>
-          <li>Wait for Marketplace to finish adding the managed solution.</li>
+          <li><a href="#download">Download the managed solution ZIP</a>. Do not extract it.</li>
+          <li>Sign in to <a href="https://make.powerapps.com">Power Apps</a> with your System Administrator account and select the target environment.</li>
+          <li>Select <strong>Solutions &gt; Import solution &gt; Browse</strong> and choose the ZIP. Select <strong>Next</strong>, confirm <strong>Agent Review Center</strong> from <strong>PowerCAT</strong>, and select <strong>Next</strong> again.</li>
+          <li>When prompted, select or create connections for <strong>Agent Review Center | Dataverse</strong> (Microsoft Dataverse) and <strong>Agent Review Tool | Agents</strong> (Agents).</li>
+          <li>Select <strong>Import</strong> and wait for the success message. Then open <strong>Agent Review Center</strong> directly.</li>
         </ol>
 
         <div class="callout callout--verify">
@@ -382,7 +382,7 @@
           <h3 class="phase__title" id="setup-app-h">
             <span class="step-num" aria-hidden="true">5</span>
             <span class="phase__summary-copy">
-              <span class="phase__summary-title">Run the one-time setup app</span>
+              <span class="phase__summary-title">Open Agent Review Center</span>
               <span class="phase__summary-meta"><span><strong>Who:</strong> System Administrator</span><span><strong>When:</strong> Right after import</span></span>
             </span>
             <span class="phase__summary-action" aria-hidden="true">
@@ -398,20 +398,19 @@
         <dl class="phase__meta">
           <dt>Who</dt><dd>A System Administrator, usually the person who imported the solution.</dd>
           <dt>When</dt><dd>Right after the import.</dd>
-          <dt>Done when</dt><dd>The app shows <strong>Setup is complete</strong>, or you&rsquo;ve checked the connection references and flows by hand using the checks below.</dd>
+          <dt>Done when</dt><dd>Agent Review Center opens and you can access its readiness checklist.</dd>
         </dl>
 
-        <p>The setup app is named <strong>Copilot Agent Kit Installer</strong>. Despite its name, it&rsquo;s part of the Agent Review Center solution: it connects Agent Review Center&rsquo;s connections and starts the Review Agent Components flow.</p>
+        <p>After importing the solution, open <strong>Agent Review Center</strong> directly. You do not need to run <strong>Copilot Agent Kit Installer</strong> first.</p>
         <ol class="procedure">
-          <li>In Power Apps, select <strong>Apps</strong> and open <strong>Copilot Agent Kit Installer</strong>.</li>
+          <li>In Power Apps, select <strong>Apps</strong> and open <strong>Agent Review Center</strong>.</li>
           <li>If Power Apps asks you to allow its connections, select <strong>Allow</strong>.</li>
-          <li>The setup app checks four things and fixes what it can.</li>
-          <li>Wait for <strong>Setup is complete</strong>.</li>
+          <li>Open the readiness checklist from the welcome screen or <strong>Settings</strong> (gear), then select <strong>Run checks</strong>.</li>
         </ol>
 
         <div class="table-wrap">
           <table class="table table--labelled">
-            <caption class="visually-hidden">The four checks in the setup app</caption>
+            <caption class="visually-hidden">Connection and workflow checks</caption>
             <thead>
               <tr>
                 <th scope="col">Check</th>
@@ -439,15 +438,15 @@
           </table>
         </div>
 
-        <p>You can run the setup app again at any time to repair the connections and the flow.</p>
+        <p>If a connection or flow is not ready, select the connection in the readiness checklist, then turn on the required flow. Ask the solution owner or a System Administrator if you do not have permission.</p>
 
         <div class="callout callout--verify">
           <p><strong>Check it worked</strong></p>
-          <p>The setup app shows <strong>Setup is complete</strong>, and both flows show <strong>On</strong> in Power Automate.</p>
+          <p>Agent Review Center opens. Check <strong>Connections enabled</strong> and <strong>Flows enabled</strong> in the readiness checklist before running a review.</p>
         </div>
 
-        <p class="learn-more">See <a href="faq.html#setup-could-not-complete">Setup could not complete</a> in the FAQ if the setup app stops.</p>
-        <p class="handoff"><strong>Next:</strong> when setup is complete, tell the agent owner and the reviewers.</p>
+        <p class="learn-more">See <a href="faq.html#connection-references-need-connection">connection troubleshooting</a> if a connection is missing.</p>
+        <p class="handoff"><strong>Next:</strong> tell the agent owner and the reviewers when the app is ready.</p>
         </div>
       </details>
 
@@ -642,10 +641,10 @@
 
         <h4 id="upgrade">Upgrade to a new version</h4>
         <ol class="procedure">
-          <li>Open the <a href="https://marketplace.microsoft.com/en-us/product/microsoftpowercatarch.agentreviewprogram">Agent Review Center listing in Microsoft Marketplace</a>, and select <strong>Get it now</strong>.</li>
-          <li>Sign in with a System Administrator account, choose the environment where Agent Review Center is already installed, and follow the Marketplace prompts.</li>
-          <li>Wait for Marketplace to finish updating the managed solution.</li>
-          <li>Open Agent Review Center and select <strong>Run checks</strong>. If connections or flows show as off, run the setup app again.</li>
+          <li>Download the managed solution ZIP from the <a href="https://github.com/microsoft/AI-Solution-Review/releases/latest">latest release</a>.</li>
+          <li>Sign in to Power Apps with a System Administrator account and select the environment where Agent Review Center is already installed.</li>
+          <li>Select <strong>Solutions &gt; Import solution</strong>, choose the ZIP, keep the default upgrade option, and select <strong>Import</strong>.</li>
+          <li>Open Agent Review Center directly and select <strong>Run checks</strong>. Resolve missing connections and enable required flows from the readiness checklist.</li>
         </ol>
         <p>Your existing reviews and results stay in place. To hear about new versions, select <strong>Watch &gt; Custom &gt; Releases</strong> on the <a href="https://github.com/microsoft/AI-Solution-Review">GitHub repository</a>. The <a href="https://github.com/microsoft/AI-Solution-Review/blob/main/CHANGELOG.md">changelog</a> lists what changed.</p>
 
@@ -694,7 +693,7 @@
               </tr>
               <tr>
                 <th scope="row">Copilot Agent Kit Installer (code app)</th>
-                <td data-label="What it does">The one-time setup app for the connections and the Review Agent Components flow.</td>
+                <td data-label="What it does">Included in the solution; not required before opening Agent Review Center.</td>
               </tr>
               <tr>
                 <th scope="row">Review Agent Components (cloud flow)</th>

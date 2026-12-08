@@ -10,7 +10,7 @@ in your own tenant.
 1. [Check the prerequisites](#1-check-the-prerequisites)
 2. [Download the solution](#2-download-the-solution)
 3. [Import the solution](#3-import-the-solution)
-4. [Run the setup app once](#4-run-the-setup-app-once)
+4. [Open Agent Review Center](#4-open-agent-review-center)
 5. [Clear the readiness checklist](#5-clear-the-readiness-checklist)
 6. [Give reviewers access](#6-give-reviewers-access)
 
@@ -61,28 +61,19 @@ Get-FileHash .\AgentReviewCenter_20261125.2_managed.zip -Algorithm SHA256
 
 7. Select **Import** and wait for the success message. This can take several minutes.
 
-If you cannot finish a connection here, continue. The setup app in the next step checks both
-connections and repairs the workflow's connections if needed.
+If a connection still needs attention after import, use the readiness checklist in Agent Review
+Center to select its connection and enable the required flows.
 
-## 4. Run the setup app once
+<a id="4-run-the-setup-app-once"></a>
 
-The solution includes a one-time setup app named **Copilot Agent Kit Installer**.
+## 4. Open Agent Review Center
 
-1. In Power Apps, select **Apps** and open **Copilot Agent Kit Installer**.
+After importing the solution, open **Agent Review Center** directly. You do not need to run
+**Copilot Agent Kit Installer** first.
+
+1. In Power Apps, select **Apps** and open **Agent Review Center**.
 2. If Power Apps asks you to allow its connections, select **Allow**.
-3. The **Agent Review setup** screen checks four things and fixes what it can:
-
-   | Check | What it confirms |
-   |---|---|
-   | **Agents connection** | Power Apps assigned a connected Agents account. |
-   | **Dataverse connection** | Power Apps assigned a connected Dataverse account. |
-   | **Workflow connections** | The **Review Agent Components** workflow uses the assigned Agents and Dataverse connections. |
-   | **Review workflow** | The **Review Agent Components** workflow is started. |
-
-4. Wait for **Setup is complete**.
-
-If you see **Setup could not complete**, see [Troubleshooting](troubleshooting.md#setup-and-install).
-You can run the setup app again at any time to repair connections and the workflow.
+3. Continue to the readiness checklist below.
 
 ## 5. Clear the readiness checklist
 
@@ -129,7 +120,7 @@ publisher **PowerCAT** (prefix `cat`).
 | Type | Name | Purpose |
 |---|---|---|
 | Code app | **Agent Review Center** | The app you use to run reviews and read results. |
-| Code app | **Copilot Agent Kit Installer** | One-time setup for Agent Review connections and workflow activation. |
+| Code app | **Copilot Agent Kit Installer** | Included in the solution; not required before opening Agent Review Center. |
 | Cloud flow | **Review Agent Components** | Runs the review. Uses the Dataverse and Agents connections. |
 | Cloud flow | **Global \| LogFeatureTelemetry I ARC** | Called by the app when you use a feature (for example, creating or re-running a review). It contains no connectors. |
 | Plug-in | **AgentRuntimeAnalyzer** | Processes runtime analysis jobs asynchronously in Dataverse. |
@@ -145,7 +136,7 @@ The solution depends on Copilot Studio being provisioned in the environment.
 3. Power Apps recognizes that **Agent Review Center** is already installed. Keep the default upgrade
    option and select **Import**.
 4. Open **Agent Review Center** and select **Run checks** in the readiness checklist. If connections
-   or flows show as off, run the **Copilot Agent Kit Installer** app again.
+   or flows show as off, select their connections and enable the required flows from the checklist.
 
 Your existing reviews and results stay in place. See the [changelog](../CHANGELOG.md) for what
 changed.

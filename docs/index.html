@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://microsoft.github.io/AI-Solution-Review/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Agent Review Center logo">
+<meta property="og:image:alt" content="Agent Review Program: expert-guided reviews of Copilot Studio agents with Agent Review Center">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://microsoft.github.io/AI-Solution-Review/">
 
@@ -64,13 +64,13 @@
       </summary>
       <ul class="quick-nav__list">
         <li><a class="quick-nav__link" href="#program-and-center">The program and the tool</a></li>
-        <li><a class="quick-nav__link" href="#overview-video">See it in two minutes</a></li>
         <li><a class="quick-nav__link" href="#how-it-runs">How the program runs</a></li>
         <li><a class="quick-nav__link" href="#about-center">What Agent Review Center is</a></li>
         <li><a class="quick-nav__link" href="#see-it">What you get back</a></li>
-        <li><a class="quick-nav__link" href="#install">Install Agent Review Center</a></li>
+        <li><a class="quick-nav__link" href="#overview-video">See it in two minutes</a></li>
         <li><a class="quick-nav__link" href="#what-you-need">What you need to bring</a></li>
         <li><a class="quick-nav__link" href="#nominate">Nominate an agent</a></li>
+        <li><a class="quick-nav__link" href="#install">Install Agent Review Center</a></li>
         <li><a class="quick-nav__link" href="#contact">Contact the Agent Review Program team</a></li>
       </ul>
     </details>
@@ -79,129 +79,270 @@
 
 <main id="main">
 
-  <!-- ============================= HERO ============================= -->
-  <section class="hero" id="overview">
-    <div class="wrap hero__inner">
-
-      <div class="hero__copy">
-        <p class="eyebrow">Microsoft Agent Review Program</p>
-        <h1 class="hero__title">Know whether your agent is ready to ship</h1>
-
-        <p class="hero__lede">
-          Microsoft experts help you review, debug, optimize, and validate your Copilot&nbsp;Studio
-          agents, declarative agents, and skills. You use Agent Review Center, a tool you install in your
-          own environment and keep.
-        </p>
-
-        <p class="hero__actions">
-          <a class="btn btn--primary btn--lg" href="#nominate">Nominate an agent</a>
-          <a class="btn btn--ghost btn--lg" href="#overview-video">Watch the overview</a>
-        </p>
-
-        <ul class="hero__trust">
-          <li>
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M3 8.4 6.2 11.6 13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            For agents in testing, pilot, or production
-          </li>
-          <li>
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M3 8.4 6.2 11.6 13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Installed in your own environment
-          </li>
-          <li>
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M3 8.4 6.2 11.6 13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Results stored in Dataverse in that environment
-          </li>
-          <li>
-            <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M3 8.4 6.2 11.6 13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            You keep the tool afterward
-          </li>
-        </ul>
+  <!-- ============================= HERO =============================
+       Headline, one primary action, then the product itself: a real
+       review result with its key panels lifted out and enlarged. -->
+  <section class="x-hero" id="overview">
+    <div class="wrap">
+      <a class="x-pill" href="#install"><span class="x-pill__tag">New</span><span>Agent Review Center 20261125.2<span class="x-pill__more"> is available</span></span><span aria-hidden="true">&rarr;</span></a>
+      <div class="x-hero__head">
+        <h1 class="x-hero__title">Know whether your agent is ready to ship</h1>
+        <div class="x-hero__side">
+          <p class="x-hero__lede">Microsoft experts review your Copilot&nbsp;Studio agents, declarative agents, and skills with you, in three sessions over four weeks. You keep Agent Review Center, the app that scores them.</p>
+          <p class="x-hero__actions">
+            <a class="btn btn--primary btn--lg" href="#nominate">Nominate an agent</a>
+            <a class="x-link" href="#how-it-runs">See how it works <span aria-hidden="true">&rarr;</span></a>
+          </p>
+        </div>
       </div>
+    </div>
 
-      <!-- Scored review result from Agent Review Center. -->
-      <div class="hero__visual">
-        <img class="hero__shot" src="assets/shot-scorecard.png"
-             srcset="assets/shot-scorecard-1262.png 1262w, assets/shot-scorecard.png 2524w"
-             sizes="(max-width: 1040px) calc(100vw - 40px), 540px"
-             alt="Agent Review Center showing a rolled-up score of B, 83 out of 100, across three Copilot Studio agents, with a review summary of 26 of 37 checks passed and a list of findings below."
-             width="2524" height="1344" decoding="async" fetchpriority="high">
+    <div class="wrap">
+      <div class="x-stage x-stage--hero">
+        <figure class="x-shot x-shot--back">
+          <img src="assets/shot-scorecard.png"
+               srcset="assets/shot-scorecard-1262.png 1262w, assets/shot-scorecard.png 2524w"
+               sizes="(max-width: 1240px) calc(100vw - 56px), 1160px"
+               alt="Agent Review Center review results: a rolled-up score of B, 83 out of 100, across three Copilot Studio agents, a review summary of 26 of 37 checks passed, and a list of findings."
+               width="2524" height="1344" decoding="async" fetchpriority="high">
+        </figure>
+        <figure class="x-shot x-shot--phone">
+          <img src="assets/crop-score-mobile.png" alt="Agent Review Center showing a rolled-up score of B, 83 out of 100, for the DevDocs Assistant agent and two others." width="504" height="262" decoding="async">
+        </figure>
+
+        <!-- Lifted panels, rebuilt in HTML from the same sample review so they
+             stay sharp and readable. Values match the screenshot behind. -->
+        <div class="x-lift x-lift--runtime" aria-hidden="true">
+          <p class="x-lift__label">Runtime &middot; from real conversations</p>
+          <div class="x-lift__stats">
+            <p><b class="num">151</b><span>conversations</span></p>
+            <p><b class="num x-bad">12</b><span>with errors</span></p>
+            <p><b class="num">237</b><span>tool calls</span></p>
+          </div>
+        </div>
+        <div class="x-lift x-lift--finding" aria-hidden="true">
+          <p class="x-lift__row"><b>Contradictory Skill Guidance</b><span class="x-tag x-tag--fail">Fail</span></p>
+          <p class="x-lift__chips"><span class="x-tag x-tag--ai">AI generated</span><span class="x-tag">High severity</span></p>
+          <p class="x-lift__label">Why it matters</p>
+          <p class="x-lift__text">Two skills give conflicting instructions for the same situation, so the agent&rsquo;s behaviour becomes inconsistent.</p>
+        </div>
       </div>
+      <p class="x-note x-note--hero">Sample review on demo agents. No customer data.</p>
+    </div>
+  </section>
 
+  <!-- ===================== FACT BAND ===================== -->
+  <section class="x-facts" aria-label="The program at a glance">
+    <div class="wrap">
+      <dl class="x-facts__list">
+        <div><dt>Sessions with Microsoft experts</dt><dd class="x-facts__v">3</dd></div>
+        <div><dt>Weeks from scope to re&#8209;run</dt><dd class="x-facts__v">4</dd></div>
+        <div><dt>Hours from one named owner</dt><dd class="x-facts__v">3&ndash;6</dd></div>
+        <div><dt>Environment it runs in</dt><dd class="x-facts__v">Yours</dd><dd class="x-facts__note">Results stay in your Dataverse</dd></div>
+      </dl>
     </div>
   </section>
 
   <!-- ===================== THE PROGRAM AND THE TOOL =====================
        The one place on the page that defines the program and the tool. -->
-  <section class="section" id="program-and-center" aria-labelledby="program-and-center-h">
+  <section class="x-section" id="program-and-center" aria-labelledby="program-and-center-h">
     <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="program-and-center-h">The program and the tool</h2>
-        <p class="section__lede">
-          The Agent Review Program is an expert-guided service. Agent Review Center is the app it uses,
-          installed in your own environment.
-        </p>
+      <div class="x-head">
+        <h2 class="x-title" id="program-and-center-h">The program and the tool</h2>
+        <p class="x-lede">A service you take part in, and an app you keep.</p>
       </div>
-
-      <div class="compare" data-reveal>
-        <article class="compare__card">
-          <p class="compare__tag">The service</p>
-          <h3 class="compare__title">Agent Review Program</h3>
+      <div class="x-duo">
+        <article class="x-card">
+          <p class="x-card__kicker">The service</p>
+          <h3 class="x-card__title">Agent Review Program</h3>
           <p>Microsoft experts review your agent with you, help you fix what matters most, and re-run the review to check the fixes.</p>
-          <dl class="compare__facts">
-            <div>
-              <dt>Who it&rsquo;s for</dt>
-              <dd>Teams with an agent in testing, pilot, or production that has real conversations to analyze. Not sure? Ask your Microsoft contact.</dd>
-            </div>
-            <div>
-              <dt>How long it takes</dt>
-              <dd>Three sessions across four weeks.</dd>
-            </div>
-            <div>
-              <dt>What you leave with</dt>
-              <dd>A prioritized list of fixes, and a before-and-after comparison against your baseline.</dd>
-            </div>
+          <dl class="x-defs">
+            <div><dt>Who it&rsquo;s for</dt><dd>Teams with an agent in testing, pilot, or production that has real conversations to analyze.</dd></div>
+            <div><dt>What you leave with</dt><dd>A prioritized list of fixes, and a before-and-after comparison against your baseline.</dd></div>
           </dl>
-          <p class="compare__more"><a href="#how-it-runs">See how the program runs</a></p>
         </article>
-
-        <article class="compare__card">
-          <p class="compare__tag">The tool</p>
-          <h3 class="compare__title">Agent Review Center</h3>
+        <article class="x-card">
+          <p class="x-card__kicker">The tool</p>
+          <h3 class="x-card__title">Agent Review Center</h3>
           <p>A Power Platform app that scores how your agent is built and how it behaves in real conversations, and lists findings with fixes.</p>
-          <dl class="compare__facts">
-            <div>
-              <dt>What it reviews</dt>
-              <dd>Copilot Studio agents, plus declarative agents and skills uploaded as files.</dd>
-            </div>
-            <div>
-              <dt>After the program</dt>
-              <dd>It stays installed, so you can review your agents whenever you need to.</dd>
-            </div>
+          <dl class="x-defs">
+            <div><dt>What it reviews</dt><dd>Copilot Studio agents, plus declarative agents and skills uploaded as files.</dd></div>
+            <div><dt>After the program</dt><dd>It stays installed, so you can review your agents whenever you need to.</dd></div>
           </dl>
-          <p class="compare__more"><a href="#about-center">More about Agent Review Center</a></p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ===================== VIDEO ===================== -->
-  <section class="section section--alt" id="overview-video" aria-labelledby="video-h">
+  <!-- ===================== HOW THE PROGRAM RUNS ===================== -->
+  <section class="x-section x-section--band" id="how-it-runs" aria-labelledby="how-it-runs-h">
     <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="video-h">See it in two minutes</h2>
+      <div class="x-head">
+        <h2 class="x-title" id="how-it-runs-h">How the program runs</h2>
+        <p class="x-lede">Experts guide each session. Your team works on the agent in between.</p>
+      </div>
+      <ol class="x-track" style="--n:4">
+        <li class="x-step">
+          <p class="x-step__when">Week 1 &middot; 1 hour</p>
+          <h3 class="x-step__title">Discovery and setup</h3>
+          <p>Confirm the use case, scope, success criteria, and top concerns. Install Agent Review Center and get the data ready.</p>
+          <p class="x-step__out">You leave with an agreed scope and a plan.</p>
+        </li>
+        <li class="x-step">
+          <p class="x-step__when">Week 2 &middot; 1&ndash;2 hours</p>
+          <h3 class="x-step__title">Findings and recommendations</h3>
+          <p>Walk through the risk-ranked findings and agree which fixes to make, with the rationale for each.</p>
+          <p class="x-step__out">You leave with prioritized, agreed actions.</p>
+        </li>
+        <li class="x-step x-step--yours">
+          <p class="x-step__when">Week 3 &middot; your team</p>
+          <h3 class="x-step__title">You make the fixes</h3>
+          <p>Your owner implements the agreed changes in the agent.</p>
+        </li>
+        <li class="x-step">
+          <p class="x-step__when">Week 4 &middot; 1&ndash;2 hours</p>
+          <h3 class="x-step__title">Re-run against the baseline</h3>
+          <p>Re-run the review, compare it with your baseline, and identify remaining gaps.</p>
+          <p class="x-step__out">You leave with a final summary and next steps.</p>
+        </li>
+      </ol>
+      <p class="x-after">Afterward, Agent Review Center stays installed. Select <strong>Review again</strong> whenever the agent changes.</p>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT AGENT REVIEW CENTER IS =====================
+       Bento: each tile holds a small HTML rendering of a real panel from
+       the sample review, not an icon and a paragraph. -->
+  <section class="x-section" id="about-center" aria-labelledby="about-center-h">
+    <div class="wrap">
+      <div class="x-head">
+        <h2 class="x-title" id="about-center-h">What Agent Review Center is</h2>
+        <p class="x-lede">Three kinds of checks, one score out of 100, and findings with evidence and fixes.</p>
       </div>
 
-      <figure class="video" data-reveal>
+      <div class="x-bento">
+        <article class="x-tile x-tile--wide">
+          <div class="x-tile__copy">
+            <h3>Configuration checks</h3>
+            <p>Rules check how the agent is built: instructions, skills, tools, knowledge, orchestration, and evaluation coverage.</p>
+          </div>
+          <div class="x-mini" role="img" aria-label="Sample review summary: 26 of 37 checks passed, 70 percent, with two failed findings listed.">
+            <p class="x-mini__row"><span>Total checks passed</span><b class="num">26 / 37</b></p>
+            <div class="x-meter"><span style="width:70%"></span></div>
+            <ul class="x-mini__list">
+              <li><span>Contradictory Skill Guidance <code>XSK-03</code></span><span class="x-tag x-tag--fail">Fail</span></li>
+              <li><span>Instructions attempt to alter citation behavior <code>INS-08</code></span><span class="x-tag x-tag--fail">Fail</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="x-tile">
+          <div class="x-tile__copy">
+            <h3>AI-assisted checks</h3>
+            <p>AI-assisted checks run through the Agents connector. Their findings are labeled, so you check the evidence before you act.</p>
+          </div>
+          <div class="x-mini" role="img" aria-label="Sample AI-assisted finding, Contradictory Skill Guidance, labeled AI generated and High severity.">
+            <p class="x-mini__title">Contradictory Skill Guidance</p>
+            <p class="x-mini__chips"><span class="x-tag x-tag--ai">AI generated</span><span class="x-tag">High severity</span></p>
+            <p class="x-mini__foot">Do controlling statements in different skills agree?</p>
+          </div>
+        </article>
+
+        <article class="x-tile">
+          <div class="x-tile__copy">
+            <h3>Runtime analysis</h3>
+            <p>Transcripts of a Copilot Studio agent show errors, latency, and which knowledge it actually uses.</p>
+          </div>
+          <div class="x-mini x-mini--stats" role="img" aria-label="Sample runtime analysis: 151 conversations analyzed, 12 with errors, 15.5 seconds average tool time.">
+            <p><b class="num">151</b><span>conversations</span></p>
+            <p><b class="num x-bad">12</b><span>with errors</span></p>
+            <p><b class="num">15.5&nbsp;s</b><span>avg tool time</span></p>
+          </div>
+        </article>
+
+        <article class="x-tile">
+          <div class="x-tile__copy">
+            <h3>Knowledge it never uses</h3>
+            <p>See which configured sources answers actually cite.</p>
+          </div>
+          <div class="x-mini" role="img" aria-label="Sample knowledge usage: 5 sources confirmed used and 348 never used.">
+            <p class="x-mini__row"><span>5 used</span><span>348 never used</span></p>
+            <div class="x-meter x-meter--split"><span style="width:2%"></span></div>
+          </div>
+        </article>
+
+        <article class="x-tile">
+          <div class="x-tile__copy">
+            <h3>Progress against your baseline</h3>
+            <p>Each re-run is scored against your first review.</p>
+          </div>
+          <div class="x-mini" role="img" aria-label="Sample score progress over three reviews: 84, 84, then 95 out of 100, up 11 points.">
+            <div class="x-rings">
+              <div class="x-rings__item"><div class="x-ring x-ring--sm" style="--p:84"><span>84</span></div><span>Review 1</span></div>
+              <div class="x-rings__item"><div class="x-ring x-ring--sm" style="--p:84"><span>84</span></div><span>Review 2</span></div>
+              <div class="x-rings__item"><div class="x-ring x-ring--sm x-ring--now" style="--p:95"><span>95</span></div><span>Review 3</span></div>
+              <p class="x-rings__delta num x-good">+11</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="x-note">Figures from a sample review on demo agents. What it reviews and its limits are in the <a href="faq.html#faq-about-h">FAQ about Agent Review Center</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===================== SCREENSHOTS ===================== -->
+  <section class="x-section x-section--band" id="see-it" aria-labelledby="see-it-h">
+    <div class="wrap">
+      <div class="x-head">
+        <h2 class="x-title" id="see-it-h">What you get back</h2>
+        <p class="x-lede">Real screens from a sample review.</p>
+      </div>
+      <!-- One view at a time with tabs when JavaScript runs (main.js);
+           without it every panel shows, stacked. -->
+      <div class="showcase">
+        <ul class="showcase__tabs" role="tablist" aria-label="Views in Agent Review Center">
+          <li role="presentation"><a class="showcase__tab" role="tab" id="tab-findings" href="#shot-findings" aria-controls="shot-findings" aria-selected="true">Findings</a></li>
+          <li role="presentation"><a class="showcase__tab" role="tab" id="tab-runtime" href="#shot-runtime" aria-controls="shot-runtime">Runtime errors</a></li>
+          <li role="presentation"><a class="showcase__tab" role="tab" id="tab-knowledge" href="#shot-knowledge" aria-controls="shot-knowledge">Knowledge</a></li>
+          <li role="presentation"><a class="showcase__tab" role="tab" id="tab-progress" href="#shot-progress" aria-controls="shot-progress">Progress</a></li>
+          <li role="presentation"><a class="showcase__tab" role="tab" id="tab-architecture" href="#shot-architecture" aria-controls="shot-architecture">Architecture</a></li>
+        </ul>
+        <figure class="showcase__panel" id="shot-findings" role="tabpanel" aria-labelledby="tab-findings">
+          <figcaption class="showcase__copy"><strong>Findings you can act on</strong><span>Each finding shows the evidence, why it matters, how to fix it, and references.</span></figcaption>
+          <div class="x-stage"><div class="x-shot"><picture><source media="(max-width: 720px)" srcset="assets/crop-finding-mobile.png" width="1252" height="616"><img src="assets/crop-finding.png" alt="A finding called Contradictory Skill Guidance, expanded to show what the rule checks, the exact wording found in the agent, why it matters, and a recommendation, from a review with 26 of 37 checks passed." width="2440" height="736" decoding="async"></picture><span class="x-spot" aria-hidden="true"></span></div></div>
+        </figure>
+        <figure class="showcase__panel" id="shot-runtime" role="tabpanel" aria-labelledby="tab-runtime">
+          <figcaption class="showcase__copy"><strong>Errors from real conversations</strong><span>Errors, tool calls, and knowledge searches from your own transcripts, with failing connectors ranked by occurrence.</span></figcaption>
+          <div class="x-stage"><div class="x-shot"><img src="assets/crop-runtime.png" alt="Runtime error analysis showing 151 conversations analyzed, 12 with errors, 237 tool calls, and 65 knowledge searches, above a list of failing connectors ranked by occurrence." width="2468" height="768" loading="lazy" decoding="async"></div></div>
+        </figure>
+        <figure class="showcase__panel" id="shot-knowledge" role="tabpanel" aria-labelledby="tab-knowledge">
+          <figcaption class="showcase__copy"><strong>Knowledge your agent never uses</strong><span>In this sample review, 348 of 357 configured sources were never cited.</span></figcaption>
+          <div class="x-stage"><div class="x-shot"><img src="assets/crop-knowledge.png" alt="Knowledge usage showing 357 sources configured, 5 confirmed used, 348 never used, and 65 knowledge searches." width="2468" height="348" loading="lazy" decoding="async"></div></div>
+        </figure>
+        <figure class="showcase__panel" id="shot-progress" role="tabpanel" aria-labelledby="tab-progress">
+          <figcaption class="showcase__copy"><strong>Track progress against your baseline</strong><span>Each re-run is scored against your first review.</span></figcaption>
+          <div class="x-stage"><div class="x-shot"><img src="assets/crop-progress.png" alt="A score progress chart tracking one agent across three reviews, rising to 95 out of 100, up 11 points since the first review." width="1972" height="740" loading="lazy" decoding="async"></div></div>
+        </figure>
+        <figure class="showcase__panel" id="shot-architecture" role="tabpanel" aria-labelledby="tab-architecture">
+          <figcaption class="showcase__copy"><strong>How your agent fits together</strong><span>Links configured on the agent are solid; links only the AI review found are dotted.</span></figcaption>
+          <div class="x-stage"><div class="x-shot x-shot--narrow"><img src="assets/shot-architecture-map.png" alt="Architecture map of a sample agent linked to two skills, two connector tools, and a knowledge file. Solid lines show links configured on the agent; dotted lines show links found by AI review." width="824" height="588" loading="lazy" decoding="async"></div></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO ===================== -->
+  <section class="x-section" id="overview-video" aria-labelledby="video-h">
+    <div class="wrap x-split">
+      <div class="x-head x-head--side">
+        <h2 class="x-title" id="video-h">See it in two minutes</h2>
+        <p class="x-lede">A walkthrough of Agent Review Center, from a review to its findings. 2 minutes 21 seconds.</p>
+      </div>
+      <figure class="video">
         <div class="video__frame">
           <!-- Self-hosted so the page pulls in no third-party player.
                preload="none" means only the poster loads until play is pressed. -->
-          <video class="video__embed"
-                 controls
-                 preload="none"
-                 playsinline
-                 poster="assets/video-poster.png"
-                 aria-label="Agent Review Center overview video"
-                 width="1920" height="1080">
+          <video class="video__embed" controls preload="none" playsinline poster="assets/video-poster.png" aria-label="Agent Review Center overview video" width="1920" height="1080">
             <source src="assets/agent-review-overview.mp4" type="video/mp4">
             <!-- Captions: add assets/agent-review-overview.vtt, then uncomment.
             <track kind="captions" src="assets/agent-review-overview.vtt" srclang="en" label="English" default>
@@ -210,311 +351,106 @@
             <a href="assets/agent-review-overview.mp4">Download the overview video</a>.
           </video>
         </div>
-        <figcaption>A walkthrough of Agent Review Center (2 minutes 21 seconds).</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ===================== HOW THE PROGRAM RUNS ===================== -->
-  <section class="section" id="how-it-runs" aria-labelledby="how-it-runs-h">
+  <!-- ===================== TRUST ===================== -->
+  <section class="x-section x-section--band" aria-labelledby="trust-h">
     <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="how-it-runs-h">How the program runs</h2>
-        <p class="section__lede">Three sessions across four weeks. Microsoft experts guide each session, and your team works on the agent in between.</p>
+      <div class="x-trustwrap">
+      <div class="x-head x-head--side">
+        <h2 class="x-title" id="trust-h">Installed in your environment, results in your Dataverse</h2>
+        <p class="x-lede">How data is handled is in the <a href="faq.html#data-leave-tenant">FAQ on data and your tenant</a>.</p>
       </div>
-
-      <ol class="timeline timeline--detailed" data-reveal>
-        <li class="timeline__item">
-          <div class="timeline__when">
-            <p class="timeline__label">Session 1</p>
-            <p class="timeline__meta">1 hour &middot; Week 1</p>
-          </div>
-          <div class="timeline__body">
-            <p class="timeline__title">Discovery, tooling setup, and data preparation</p>
-            <p class="timeline__text">Confirm the use case, scope, success criteria, and top concerns. Install Agent Review Center and get the data ready for the review.</p>
-            <p class="timeline__text timeline__out"><strong>You leave with:</strong> an agreed scope and a plan for the review.</p>
-          </div>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__when">
-            <p class="timeline__label">Session 2</p>
-            <p class="timeline__meta">1&ndash;2 hours &middot; Week 2</p>
-          </div>
-          <div class="timeline__body">
-            <p class="timeline__title">Findings, patterns, and recommendations</p>
-            <p class="timeline__text">Walk through the risk-ranked findings in Agent Review Center, and agree which fixes to make, with the rationale for each.</p>
-            <p class="timeline__text timeline__out"><strong>You leave with:</strong> a prioritized list of recommendations and agreed actions.</p>
-          </div>
-        </li>
-        <li class="timeline__item" data-interval>
-          <div class="timeline__when">
-            <p class="timeline__label">Between sessions</p>
-            <p class="timeline__meta">Week 3</p>
-          </div>
-          <div class="timeline__body">
-            <p class="timeline__text">You implement the agreed fixes.</p>
-          </div>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__when">
-            <p class="timeline__label">Session 3</p>
-            <p class="timeline__meta">1&ndash;2 hours &middot; Week 4</p>
-          </div>
-          <div class="timeline__body">
-            <p class="timeline__title">Re-run against the baseline</p>
-            <p class="timeline__text">Re-run the review, compare it with your baseline, and identify remaining gaps and follow-ups.</p>
-            <p class="timeline__text timeline__out"><strong>You leave with:</strong> a final review summary and next steps.</p>
-          </div>
-        </li>
-        <li class="timeline__item" data-interval>
-          <div class="timeline__when">
-            <p class="timeline__label">Beyond</p>
-          </div>
-          <div class="timeline__body">
-            <p class="timeline__text">Keep the tool and review your agents whenever you need to.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ===================== WHAT AGENT REVIEW CENTER IS ===================== -->
-  <section class="section section--alt" id="about-center" aria-labelledby="about-center-h">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="about-center-h">What Agent Review Center is</h2>
-        <p class="section__lede">
-          It reviews your agents against consistent architecture criteria, and tracks how their scores
-          change over time.
-        </p>
-      </div>
-
-      <div data-reveal>
-        <h3 class="subhead subhead--first">How a review works</h3>
-        <ol class="steps--numbered review-steps">
-          <li class="steps__item">
-            <h4 class="steps__title">Configuration checks</h4>
-            <p>Rules check how the agent is built: instructions, skills, tools, knowledge, orchestration, and evaluation coverage.</p>
-          </li>
-          <li class="steps__item">
-            <h4 class="steps__title">AI-assisted checks</h4>
-            <p>The Review Agent Components flow runs AI-assisted checks through the Agents connector. Their findings are labeled <strong>AI generated</strong>, so check the evidence before you act.</p>
-          </li>
-          <li class="steps__item">
-            <h4 class="steps__title">Runtime analysis</h4>
-            <p>For a Copilot Studio agent, its conversation transcripts show errors, latency, and which knowledge sources it actually uses.</p>
-          </li>
-        </ol>
-        <p class="review-result">You get a letter grade, a score out of 100, and findings with evidence and fixes. Select <strong>Review again</strong> after you fix, and compare against your baseline.</p>
-        <p class="learn-more">What it reviews, its features, and its limits are in the <a href="faq.html#faq-about-h">FAQ about Agent Review Center</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== SCREENSHOTS ===================== -->
-  <section class="section" id="see-it" aria-labelledby="see-it-h">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="see-it-h">What you get back</h2>
-        <p class="section__lede">Taken from a sample review.</p>
-      </div>
-
-      <div class="gallery">
-
-        <figure class="shot" data-reveal>
-          <img class="shot__img" src="assets/shot-finding-detail.png"
-               srcset="assets/shot-finding-detail-1262.png 1262w, assets/shot-finding-detail.png 2524w"
-               sizes="(max-width: 1140px) calc(100vw - 40px), 1084px"
-               alt="A finding called Contradictory Skill Guidance expanded to show what the rule checks, the exact wording found in the agent, why it matters, and a recommendation, beside a filterable list of 47 findings."
-               width="2524" height="1344" loading="lazy" decoding="async">
-          <figcaption>
-            <strong>Findings you can act on</strong>
-            Each finding shows the evidence, why it matters, how to fix it, and references.
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-reveal>
-          <img class="shot__img" src="assets/shot-runtime-errors.png"
-               srcset="assets/shot-runtime-errors-1262.png 1262w, assets/shot-runtime-errors.png 2524w"
-               sizes="(max-width: 1140px) calc(100vw - 40px), 1084px"
-               alt="Runtime error analysis showing 151 conversations analyzed, 12 with errors, 237 tool calls, and 65 knowledge searches, above a list of failing connectors ranked by occurrence."
-               width="2524" height="1344" loading="lazy" decoding="async">
-          <figcaption>
-            <strong>Errors from real conversations</strong>
-            Errors, tool calls, and knowledge searches from your own conversation transcripts.
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-reveal>
-          <img class="shot__img" src="assets/shot-knowledge-usage.png"
-               srcset="assets/shot-knowledge-usage-1262.png 1262w, assets/shot-knowledge-usage.png 2524w"
-               sizes="(max-width: 1140px) calc(100vw - 40px), 1084px"
-               alt="Knowledge usage showing 357 sources configured, 5 confirmed used, and 348 never used, with knowledge sources ranked from most to least used."
-               width="2524" height="1344" loading="lazy" decoding="async">
-          <figcaption>
-            <strong>Knowledge your agent never uses</strong>
-            In this sample review, 348 of 357 configured sources were never cited.
-          </figcaption>
-        </figure>
-
-        <figure class="shot" data-reveal>
-          <img class="shot__img" src="assets/shot-score-progress.png"
-               srcset="assets/shot-score-progress-1262.png 1262w, assets/shot-score-progress.png 2524w"
-               sizes="(max-width: 1140px) calc(100vw - 40px), 1084px"
-               alt="A score progress chart tracking one agent across three reviews, rising to 95 out of 100, up 11 points since the first review."
-               width="2524" height="1344" loading="lazy" decoding="async">
-          <figcaption>
-            <strong>Track progress against your baseline</strong>
-            Each re-run is scored against your first review.
-          </figcaption>
-        </figure>
-
-        <figure class="shot shot--native" data-reveal>
-          <img class="shot__img" src="assets/shot-architecture-map.png"
-               alt="Architecture map of a sample agent linked to two skills, two connector tools, and a knowledge file. Solid lines show links configured on the agent; dotted lines show links found by AI review."
-               width="824" height="588" loading="lazy" decoding="async">
-          <figcaption>
-            <strong>How your agent fits together</strong>
-            The architecture map shows links configured on the agent, and links that only the AI review found.
-          </figcaption>
-        </figure>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== INSTALL ===================== -->
-  <section class="section section--alt" id="install" aria-labelledby="install-h">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="install-h">Install Agent Review Center</h2>
-        <p class="section__lede">
-          Most setup needs a Power Platform admin, and transcripts only build up after recording is on,
-          so start early.
-        </p>
-      </div>
-
-      <ol class="steps--numbered install-overview" data-reveal>
-        <li class="steps__item">
-          <h3 class="steps__title"><span class="steps__range">Steps 1&ndash;2 &middot;</span> Prepare the environments</h3>
-          <p>Credits allocated, code apps on, and transcript recording on.</p>
-          <p class="steps__who"><span class="who"><span class="visually-hidden">Who: </span>Power Platform admin or environment admin</span></p>
-        </li>
-        <li class="steps__item">
-          <h3 class="steps__title"><span class="steps__range">Step 3 &middot;</span> Allow the connectors</h3>
-          <p>Microsoft Dataverse, Agents, and Power Automate Management, together in the same group.</p>
-          <p class="steps__who"><span class="who"><span class="visually-hidden">Who: </span>Power Platform admin</span></p>
-        </li>
-        <li class="steps__item">
-          <h3 class="steps__title"><span class="steps__range">Steps 4&ndash;5 &middot;</span> Install the solution and open Agent Review Center</h3>
-          <p>Download and import the managed solution ZIP, then open Agent Review Center directly. You do not need to run Copilot Agent Kit Installer first.</p>
-          <p class="steps__who"><span class="who"><span class="visually-hidden">Who: </span>System Administrator in the environment</span></p>
-        </li>
-        <li class="steps__item">
-          <h3 class="steps__title"><span class="steps__range">Steps 6&ndash;8 &middot;</span> Share, verify, and run your first review</h3>
-          <p>Assign roles, share the agent and the app, then run the readiness checks.</p>
-          <p class="steps__who"><span class="who"><span class="visually-hidden">Who: </span>System Administrator, agent owner, and reviewers</span></p>
-        </li>
-      </ol>
-
-      <!-- ===================== SOLUTION DOWNLOAD ========================
-           Keep this URL in sync with install.html (#download).
-           ================================================================ -->
-      <div class="download-card" data-reveal>
-        <div class="download-card__text">
-          <p class="download-card__title">Download Agent Review Center</p>
-          <p class="download-card__meta">Managed solution &middot; Version 20261125.2 &middot; 2.0 MB</p>
-          <p class="download-card__note">Import the ZIP as-is into your Power Platform environment; do not extract it. Then open Agent Review Center directly.</p>
-          <p class="download-card__note">Follow the <a href="install.html#import-solution">installation guide</a>. See the <a href="https://github.com/microsoft/AI-Solution-Review#download">repository download details</a> for the SHA-256 checksum.</p>
-        </div>
-        <div class="download-card__actions">
-          <a class="btn btn--primary"
-             href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip">Download solution ZIP</a>
-          <a class="btn btn--ghost" href="install.html">Read the installation guide</a>
-        </div>
+      <ul class="x-trust">
+        <li><h3>Installed in your environment</h3><p>A managed solution you import into your own Power Platform environment. It reads agent configuration and conversation transcripts through the three connectors you allow.</p></li>
+        <li><h3>Results in your Dataverse</h3><p>Reviews and results are stored in Dataverse in that environment.</p></li>
+        <li><h3>AI findings are labeled</h3><p>Anything an AI check produced is marked AI generated, so a person checks the evidence. <a href="faq.html#findings-always-right">Are findings always right?</a></p></li>
+        <li><h3>Yours to keep</h3><p>The app stays after the program, so you can review again whenever you need to.</p></li>
+      </ul>
       </div>
     </div>
   </section>
 
   <!-- ===================== WHAT YOU NEED TO BRING ===================== -->
-  <section class="section" id="what-you-need" aria-labelledby="what-you-need-h">
+  <section class="x-section" id="what-you-need" aria-labelledby="what-you-need-h">
     <div class="wrap">
-      <div class="section__head" data-reveal>
-        <h2 class="section__title" id="what-you-need-h">What you need to bring</h2>
-        <p class="section__lede">What your team puts in, and what Agent Review Center needs.</p>
+      <div class="x-head">
+        <h2 class="x-title" id="what-you-need-h">What you need to bring</h2>
+        <p class="x-lede">What your team puts in, and what Agent Review Center needs.</p>
       </div>
-
-      <h3 class="subhead subhead--first" data-reveal>Your commitment</h3>
-      <ol class="commitments" data-reveal>
-        <li class="requirement">
-          <h4 class="requirement__title">A named owner with the right access</h4>
-          <p>One person who can work on the agent directly, with about <strong>3&ndash;6 hours</strong> across the sessions.</p>
-        </li>
-        <li class="requirement">
-          <h4 class="requirement__title">Agent Review Center installed</h4>
-          <p>Agreement to install and run Agent Review Center in your own environment. See the <a href="install.html">installation guide</a>.</p>
-        </li>
-        <li class="requirement">
-          <h4 class="requirement__title">An agent with a meaningful user base</h4>
-          <p>In testing, pilot, or production, with real conversations to analyze.</p>
-        </li>
-      </ol>
-
-      <h3 class="subhead" data-reveal>Licenses, capacity, and environment</h3>
-      <div class="requirements-grid" data-reveal>
-        <article class="requirement">
-          <h4 class="requirement__title">Copilot Studio</h4>
-          <p>Copilot Studio tenant license, plus a <strong>Copilot Studio User License</strong> for each person who uses Agent Review Center.</p>
-        </article>
-
-        <article class="requirement">
-          <h4 class="requirement__title">Power Apps Premium</h4>
-          <p>Power Apps Premium coverage for each person who uses Agent Review Center (Premium license, pay-as-you-go, or App Pass).</p>
-        </article>
-
-        <article class="requirement">
-          <h4 class="requirement__title">Copilot Credits</h4>
-          <p>Copilot Credits (Copilot Studio capacity pack or pay-as-you-go billing plan).</p>
-        </article>
-
-        <article class="requirement">
-          <h4 class="requirement__title">Dataverse environment</h4>
-          <p>Standard release.</p>
-        </article>
+      <div class="x-need">
+        <div>
+          <h3 class="x-need__h">Your commitment</h3>
+          <ul class="x-list">
+            <li><b>A named owner with the right access.</b> One person who can work on the agent directly, with about 3&ndash;6 hours across the sessions.</li>
+            <li><b>Agent Review Center installed</b> in your own environment. See the <a href="install.html">installation guide</a>.</li>
+            <li><b>An agent with a meaningful user base,</b> in testing, pilot, or production, with real conversations to analyze.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="x-need__h">Licenses, capacity, and environment</h3>
+          <ul class="x-list">
+            <li><b>Copilot Studio.</b> A tenant license, plus a Copilot Studio User License for each person who uses Agent Review Center.</li>
+            <li><b>Power Apps Premium</b> coverage for each person who uses it (Premium license, pay-as-you-go, or App Pass).</li>
+            <li><b>Copilot Credits</b> (Copilot Studio capacity pack or pay-as-you-go billing plan).</li>
+            <li><b>Dataverse environment</b> on the standard release.</li>
+          </ul>
+        </div>
       </div>
-
     </div>
   </section>
 
   <!-- ===================== NOMINATE ===================== -->
-  <section class="section section--cta" id="nominate" aria-labelledby="nominate-h">
-    <div class="wrap wrap--narrow">
-      <div class="closing" data-reveal>
-        <h2 class="closing__title" id="nominate-h">Nominate an agent</h2>
-        <p class="closing__text">
-          Pick an agent in testing, pilot, or production with enough real traffic for the findings to
-          tell you something. We will scope it with you before anything starts.
-        </p>
+  <section class="x-cta" id="nominate" aria-labelledby="nominate-h">
+    <div class="wrap">
+      <h2 class="x-cta__title" id="nominate-h">Nominate an agent</h2>
+      <p class="x-cta__text">Pick an agent with enough real traffic for the findings to tell you something. We scope it with you before anything starts.</p>
+      <!-- ===================== NOMINATION FORMS =====================
+           Two audiences, two forms. These aka.ms short links are the
+           canonical entry points and are the only place either URL
+           appears anywhere on the site.
+           ============================================================ -->
+      <ul class="x-paths">
+        <li class="x-path">
+          <p class="x-path__who">You work on the agent</p>
+          <a class="btn btn--primary btn--lg" href="https://aka.ms/CATAgentReviewSignup" data-nomination-form="self">Nominate your agent</a>
+        </li>
+        <li class="x-path">
+          <p class="x-path__who">You are on a Microsoft team</p>
+          <a class="btn btn--ghost btn--lg" href="https://aka.ms/AgentReviewCustomerNomination" data-nomination-form="customer">Nominate a customer</a>
+        </li>
+      </ul>
+      <p class="x-cta__facts"><span>Runs in your own environment</span> <span>Results stay in your Dataverse</span> <span>About 3&ndash;6 hours of your owner&rsquo;s time</span></p>
+      <p class="x-cta__more"><a class="x-link" href="faq.html#how-to-join">What happens after you nominate <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+  </section>
 
-        <!-- ===================== NOMINATION FORMS =====================
-             Two audiences, two forms. These aka.ms short links are the
-             canonical entry points and are the only place either URL
-             appears anywhere on the site.
-             ============================================================ -->
-        <ul class="paths">
-          <li class="path">
-            <p class="path__who">If you are working with an agent</p>
-            <a class="btn btn--primary btn--lg"
-               href="https://aka.ms/CATAgentReviewSignup"
-               data-nomination-form="self">Nominate your agent</a>
-          </li>
-          <li class="path">
-            <p class="path__who">If you are on a Microsoft team</p>
-            <a class="btn btn--ghost btn--lg"
-               href="https://aka.ms/AgentReviewCustomerNomination"
-               data-nomination-form="customer">Nominate a customer</a>
-          </li>
-        </ul>
+  <!-- ===================== INSTALL ===================== -->
+  <section class="x-section x-section--band" id="install" aria-labelledby="install-h">
+    <div class="wrap">
+      <div class="x-head">
+        <h2 class="x-title" id="install-h">Install Agent Review Center</h2>
+        <p class="x-lede">Most setup needs a Power Platform admin, and transcripts only build up after recording is on, so start early.</p>
+      </div>
+      <div class="x-install">
+        <ol class="x-steps">
+          <li><p class="x-steps__n">Steps 1&ndash;2</p><div><h3>Prepare the environments</h3><p>Credits allocated, code apps on, and transcript recording on.</p><p class="x-who">Power Platform admin or environment admin</p></div></li>
+          <li><p class="x-steps__n">Step 3</p><div><h3>Allow the connectors</h3><p>Microsoft Dataverse, Agents, and Power Automate Management, together in the same group.</p><p class="x-who">Power Platform admin</p></div></li>
+          <li><p class="x-steps__n">Steps 4&ndash;5</p><div><h3>Install the solution and open Agent Review Center</h3><p>Import the managed solution ZIP, then open Agent Review Center directly. You do not need to run Copilot Agent Kit Installer first.</p><p class="x-who">System Administrator in the environment</p></div></li>
+          <li><p class="x-steps__n">Steps 6&ndash;8</p><div><h3>Share, verify, and run your first review</h3><p>Assign roles, share the agent and the app, then run the readiness checks.</p><p class="x-who">System Administrator, agent owner, and reviewers</p></div></li>
+        </ol>
+        <!-- ===================== SOLUTION DOWNLOAD ========================
+             Keep this URL in sync with install.html (#download).
+             ================================================================ -->
+        <aside class="x-download">
+          <p class="x-download__title">Agent Review Center</p>
+          <p class="x-download__meta">Managed solution &middot; 20261125.2 &middot; 2.0&nbsp;MB</p>
+          <p class="x-download__note">Import the ZIP as-is; do not extract it. The SHA-256 checksum is in the <a href="https://github.com/microsoft/AI-Solution-Review#download">repository download details</a>.</p>
+          <a class="btn btn--primary x-download__btn" href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip">Download solution ZIP</a>
+          <a class="x-link" href="install.html">Read the installation guide <span aria-hidden="true">&rarr;</span></a>
+        </aside>
       </div>
     </div>
   </section>
@@ -523,22 +459,14 @@
        The team mailbox lives in these mailto links only (index, install,
        faq: section + footer). Change all of them together.
        ==================================================== -->
-  <section class="section contact" id="contact" aria-labelledby="contact-h">
-    <div class="wrap wrap--narrow">
-      <div class="contact__card" data-reveal>
-        <div>
-          <h2 class="contact__title" id="contact-h">Contact the Agent Review Program team</h2>
-          <p class="contact__text">
-            Questions about the program, whether your agent is a fit, or installing Agent Review Center?
-            Email the team at
-            <a href="mailto:serenaxie@microsoft.com?subject=Agent%20Review%20Program%20question">serenaxie@microsoft.com</a>.
-            Don&rsquo;t include transcripts or other sensitive data.
-          </p>
-        </div>
-        <a class="btn btn--ghost btn--lg contact__btn"
-           href="mailto:serenaxie@microsoft.com?subject=Agent%20Review%20Program%20question">Email the Agent Review Program team</a>
+  <section class="x-contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap"><div class="x-contact__inner">
+      <div>
+        <h2 class="x-contact__title" id="contact-h">Contact the Agent Review Program team</h2>
+        <p>Questions about the program, fit, or installing? Email <a href="mailto:serenaxie@microsoft.com?subject=Agent%20Review%20Program%20question">serenaxie@microsoft.com</a>. Don&rsquo;t include transcripts or other sensitive data.</p>
       </div>
-    </div>
+      <a class="btn btn--ghost" href="mailto:serenaxie@microsoft.com?subject=Agent%20Review%20Program%20question">Email the team</a>
+    </div></div>
   </section>
 
 </main>

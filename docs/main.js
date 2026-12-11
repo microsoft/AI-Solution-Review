@@ -288,6 +288,44 @@
     });
   }
 
+  /* Showcase tabs: one product view at a time. Without JavaScript every
+     panel shows, stacked, and the tab list stays hidden. Left and right
+     arrows move between tabs, as the ARIA tabs pattern expects. */
+  function wireShowcase() {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".showcase__tab"));
+    if (!tabs.length) return;
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function (e) { e.preventDefault(); select(tab, false); });
+      tab.addEventListener("keydown", function (e) {
+        var last = tabs.length - 1;
+        var to = e.key === "ArrowRight" ? (i === last ? 0 : i + 1)
+               : e.key === "ArrowLeft" ? (i === 0 ? last : i - 1)
+               : e.key === "Home" ? 0 : e.key === "End" ? last : -1;
+        if (to < 0) return;
+        e.preventDefault();
+        select(tabs[to], true);
+      });
+    });
+    var fromHash = tabs.filter(function (t) { return t.hash === window.location.hash; })[0];
+    select(fromHash || tabs[0], false);
+    window.addEventListener("beforeprint", function () {
+      tabs.forEach(function (t) { var p = document.getElementById(t.getAttribute("aria-controls")); if (p) p.hidden = false; });
+    });
+    window.addEventListener("afterprint", function () {
+      select(tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0] || tabs[0], false);
+    });
+  }
+
   wireScrollReveal();
   wireStickyHeader();
   wireQuickNav();
@@ -295,4 +333,5 @@
   wireFaqToggles();
   wireInstallToggles();
   wirePrint();
+  wireShowcase();
 })();

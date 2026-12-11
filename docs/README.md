@@ -8,7 +8,7 @@ The customer-facing landing page for the Agent Review Program, published with Gi
 
 | Path | What it is |
 |---|---|
-| `index.html` | The landing page: quick navigation, hero, *The program and the tool*, overview video, how the program runs, what Agent Review Center is, screenshot gallery, install summary, what you need to bring, nominate, contact. |
+| `index.html` | The landing page: quick navigation, hero (with lifted panels over a sample review), a facts band, *The program and the tool*, *How the program runs* (a four-week rail), *What Agent Review Center is* (a bento of small HTML renderings of sample-review panels), *What you get back* (tabbed screenshots), the overview video, a trust section, what you need to bring, nominate, install summary with the solution download, contact. |
 | `install.html` | Installation guide: a featured solution ZIP download card followed by nine individually collapsible steps from *Before you start* to *Upgrade or uninstall*. |
 | `faq.html` | FAQ: program, Agent Review Center, installation, transcripts, results, and updates questions, plus frequently encountered setup errors, each collapsible. |
 | `styles.css` | All styling. Fluent-flavoured tokens, forced dark, responsive, reduced-motion and print aware. |
@@ -204,5 +204,11 @@ Pages behaves.
 - Colour comes from Fluent 2, on the Fluent neutral ramp, with small radii (2/4/8) and Fluent's
   elevation. The accent is the dark-theme communication blue `#2899F5`. `--text-faint` is the
   disabled grey and fails contrast for body text — never use it for copy.
+- Product shots sit on a **stage** (`.stage`): a communication-blue field inside an app window
+  frame (`.window`). That stage, and a faint light in the hero and *Nominate* bands, are the only
+  gradients on the site; never put one behind text.
+- *What you get back* is a tabbed showcase (`.showcase`, wired in `main.js`); without JavaScript
+  every panel shows, stacked. The showcase uses cropped views (`assets/crop-*.png`) cut from the
+  full 2× screenshots, so re-crop them whenever a source screenshot is replaced.
 - Screenshots are **2× captures** (2524 × 1344) shown at ~1084px. Replacing one with a 1× image will
   look soft. See [`assets/README.md`](assets/README.md) for how they are taken.

@@ -36,7 +36,11 @@ The hero shot and five gallery shots are in place. They are captures of the Agen
 | `shot-runtime-errors.png` | Gallery 2 | Runtime → Errors: conversations analysed, error counts, tool calls, and the failing connectors. |
 | `shot-knowledge-usage.png` | Gallery 3 | Runtime → Knowledge: 357 sources configured vs 5 confirmed used vs 348 never used. |
 | `shot-score-progress.png` | Gallery 4 | One agent's score across three reviews, rising to 95/100. |
-| `shot-architecture-map.png` | Gallery 5 | Architecture map of the demo ZAVA Store Operations Agent: skills, connector tools and a knowledge file, with configured links solid and AI-found links dotted. |
+| `crop-finding.png` | Hero (floating card), showcase *Findings* | The finding detail panel, cut from `shot-finding-detail.png`. |
+| `crop-runtime.png` | Showcase *Runtime errors* | The stat tiles and failing connectors, cut from `shot-runtime-errors.png`. |
+| `crop-knowledge.png` | Showcase *Knowledge* | The four knowledge tiles and the attribution note, cut from `shot-knowledge-usage.png`. |
+| `crop-progress.png` | Showcase *Progress* | The score chart card, cut from `shot-score-progress.png`. |
+| `shot-architecture-map.png` | Showcase *Architecture* | Architecture map of the demo ZAVA Store Operations Agent: skills, connector tools and a knowledge file, with configured links solid and AI-found links dotted. |
 
 **`shot-architecture-map.png` is the exception to the specification below.** It is an **824 × 588**
 crop of a 1280 × 720 (1×) capture, cropped to the map canvas. The right-hand details

@@ -14,8 +14,8 @@ body:
     id: version
     attributes:
       label: Solution version
-      description: The version from the file name, for example 20261125.2.
-      placeholder: "20261125.2"
+      description: The version from the file name, for example 20261201.9.
+      placeholder: "20261201.9"
     validations:
       required: true
   - type: dropdown
@@ -24,7 +24,7 @@ body:
       label: Where did it go wrong?
       options:
         - Importing the solution
-        - Running the setup app (Copilot Agent Kit Installer)
+        - Opening Agent Review Center or allowing its connections
         - Readiness checklist in the Agent Review Center
         - Starting or running a review
         - Runtime analysis or transcripts

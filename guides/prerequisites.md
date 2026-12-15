@@ -63,8 +63,8 @@ The Agent Review Center is installed into one Power Platform environment.
 | **Enable code apps: On** | PPAC > Environments > [env] > Settings > Product > Features > Code Apps | Power Platform admin or environment admin |
 | **Both transcript settings On** — see [below](#turn-on-transcripts-early) | PPAC > Environments > [env] > Settings > Product > Features > Copilot Studio agents | Power Platform admin or environment admin |
 
-The Agent Review Center and its setup app are both
-[code apps](https://learn.microsoft.com/power-apps/developer/code-apps/overview), which is why code
+Agent Review Center is a
+[code app](https://learn.microsoft.com/power-apps/developer/code-apps/overview), which is why code
 apps must be on before you import.
 
 ## Turn on transcripts early
@@ -102,15 +102,17 @@ What each setting affects:
 
 Your environment's
 [data policies](https://learn.microsoft.com/power-platform/admin/wp-data-loss-prevention) must allow
-these three connectors to be used together, in the same group. If the environment uses
+these two connectors to be used together, in the same group. If the environment uses
 [advanced connector policies](https://learn.microsoft.com/power-platform/admin/advanced-connector-policies),
-add all three to the allowed list.
+add both to the allowed list.
 
 | Connector | Used by | Used for |
 |---|---|---|
 | **Microsoft Dataverse** | Connection reference **Agent Review Center \| Dataverse** | Reading agent configuration and transcripts, and storing reviews and results. |
 | **Agents** | Connection reference **Agent Review Tool \| Agents** | The AI-assisted checks run by the **Review Agent Components** workflow. |
-| **Power Automate Management** | The one-time setup app, **Copilot Agent Kit Installer** | Checking the review workflow's connections and starting it. If this connector is blocked, the import fails. |
+
+Versions before 20261201.9 also needed **Power Automate Management**, for the **Copilot Agent Kit
+Installer** app they included.
 
 ## Roles and permissions
 

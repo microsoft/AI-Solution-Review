@@ -73,13 +73,13 @@
         <div class="download-card__text">
           <p class="download-card__eyebrow">Managed solution download</p>
           <h2 class="download-card__title" id="download-h">Get Agent Review Center</h2>
-          <p class="download-card__meta">Version 20261125.2 &middot; 2.0 MB</p>
-          <p class="download-card__note">Download the managed solution ZIP and <a href="#import-solution">import it in Power Apps</a>. Import the ZIP as-is; do not extract it. Then open Agent Review Center directly, without running Copilot Agent Kit Installer first.</p>
+          <p class="download-card__meta">Version 20261201.9 &middot; 2.0 MB</p>
+          <p class="download-card__note">Download the managed solution ZIP and <a href="#import-solution">import it in Power Apps</a>. Import the ZIP as-is; do not extract it. Then open Agent Review Center directly.</p>
           <p class="download-card__note">See the <a href="https://github.com/microsoft/AI-Solution-Review#download">repository download details</a> for the SHA-256 checksum.</p>
         </div>
         <div class="download-card__actions">
           <a class="btn btn--primary btn--lg"
-             href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip">Download solution ZIP</a>
+             href="https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261201.9_managed.zip">Download solution ZIP</a>
         </div>
       </div>
     </div>
@@ -223,7 +223,7 @@
         <p>Configure these settings before you import:</p>
         <ul class="bullets">
           <li><strong>Prepare the target installation environment:</strong> use a Dataverse environment on the standard release cycle, with Copilot Credits allocated.</li>
-          <li><strong>Make sure that Power Apps Code Apps is on:</strong> Agent Review Center and its setup app are both code apps.</li>
+          <li><strong>Make sure that Power Apps Code Apps is on:</strong> Agent Review Center is a code app.</li>
           <li><strong>Set transcript recording to on</strong> in the agent environment. Both transcript settings need to be on.</li>
         </ul>
 
@@ -260,10 +260,10 @@
         <dl class="phase__meta">
           <dt>Who</dt><dd>Power Platform admin.</dd>
           <dt>When</dt><dd>Before you import. After you save a policy change, wait a few minutes for it to take effect.</dd>
-          <dt>Done when</dt><dd>The three connectors below are allowed together, in every policy that applies to the environment.</dd>
+          <dt>Done when</dt><dd>The two connectors below are allowed together, in every policy that applies to the environment.</dd>
         </dl>
 
-        <p>Your data policies must allow these three connectors <strong>together, in the same group</strong>. If one is blocked, the import fails.</p>
+        <p>Your data policies must allow these two connectors <strong>together, in the same group</strong>. If one is blocked, the import fails. Versions before 20261201.9 also needed <strong>Power Automate Management</strong>, for the Copilot Agent Kit Installer app they included.</p>
 
         <div class="table-wrap">
           <table class="table table--labelled">
@@ -283,10 +283,6 @@
                 <th scope="row">Agents</th>
                 <td data-label="Used for">The AI-assisted checks run by the <strong>Review Agent Components</strong> flow. Connection reference: <strong>Agent Review Tool | Agents</strong>. It may be listed as <strong>Agents (preview)</strong>; its connector ID is <code>shared_agentnode</code>.</td>
               </tr>
-              <tr>
-                <th scope="row">Power Automate Management</th>
-                <td data-label="Used for">The one-time setup app, which checks the Review Agent Components flow&rsquo;s connections and starts it.</td>
-              </tr>
             </tbody>
           </table>
         </div>
@@ -295,12 +291,12 @@
         <ol class="procedure">
           <li>In the Power Platform admin center, go to <strong>Security &gt; Data and privacy &gt; Data policy</strong>. On older layouts, it&rsquo;s <strong>Policies &gt; Data policies</strong>.</li>
           <li>Open each policy that applies to the environment.</li>
-          <li>On the <strong>Prebuilt connectors</strong> step, make sure that <strong>Microsoft Dataverse</strong>, <strong>Agents</strong>, and <strong>Power Automate Management</strong> are all in <strong>Business</strong>. If they&rsquo;re split across groups, the import can fail with a different policy violation.</li>
+          <li>On the <strong>Prebuilt connectors</strong> step, make sure that <strong>Microsoft Dataverse</strong> and <strong>Agents</strong> are both in <strong>Business</strong>. If they&rsquo;re split across groups, the import can fail with a different policy violation.</li>
           <li>Save the policy, and wait a few minutes before you import.</li>
         </ol>
 
         <h4>If the environment uses advanced connector policies</h4>
-        <p>Advanced connector policies block every connector that isn&rsquo;t explicitly allowed, including new ones. Add all three connectors to the allowed list:</p>
+        <p>Advanced connector policies block every connector that isn&rsquo;t explicitly allowed, including new ones. Add both connectors to the allowed list:</p>
         <ul class="bullets">
           <li><strong>For a single environment:</strong> in the Power Platform admin center, select <strong>Security &gt; Data and privacy &gt; Advanced connector policies</strong>, add the connectors, and select <strong>Save</strong>.</li>
           <li><strong>For an environment group:</strong> select <strong>Manage &gt; Environment groups</strong>, open the group, and select <strong>Rules &gt; Advanced connector policies</strong>. Add the connectors, select <strong>Save</strong>, and then select <strong>Publish rules</strong>.</li>
@@ -308,7 +304,7 @@
 
         <div class="callout callout--verify">
           <p><strong>Check it worked</strong></p>
-          <p>Open each policy that applies to the environment, and confirm that Microsoft Dataverse, Agents, and Power Automate Management are all in <strong>Business</strong>, or all on the allowed list for an advanced connector policy.</p>
+          <p>Open each policy that applies to the environment, and confirm that Microsoft Dataverse and Agents are both in <strong>Business</strong>, or both on the allowed list for an advanced connector policy.</p>
         </div>
 
         <p class="learn-more">
@@ -318,7 +314,7 @@
         </p>
         <p class="learn-more">
           Import blocked by a policy? See
-          <a href="faq.html#acp-dlp-blocked-connector">Power Automate Management is blocked</a>,
+          <a href="faq.html#acp-dlp-blocked-connector">Power Automate Management is blocked</a> (versions before 20261201.9),
           <a href="faq.html#acp-agents-connector-blocked">an advanced connector policy blocks a connector</a>, and
           <a href="faq.html#cannot-edit-policy">I can&rsquo;t edit the policy</a>.
         </p>
@@ -401,7 +397,7 @@
           <dt>Done when</dt><dd>Agent Review Center opens and you can access its readiness checklist.</dd>
         </dl>
 
-        <p>After importing the solution, open <strong>Agent Review Center</strong> directly. You do not need to run <strong>Copilot Agent Kit Installer</strong> first.</p>
+        <p>After importing the solution, open <strong>Agent Review Center</strong> directly.</p>
         <ol class="procedure">
           <li>In Power Apps, select <strong>Apps</strong> and open <strong>Agent Review Center</strong>.</li>
           <li>If Power Apps asks you to allow its connections, select <strong>Allow</strong>.</li>
@@ -480,7 +476,7 @@
           <li><strong>Check their licenses.</strong> See <a href="./#what-you-need">What you need to bring</a>.</li>
           <li><strong>Assign the reviewer roles</strong> in the agent environment: Environment Maker, Bot Viewer, and Bot Transcript Viewer. In the Power Platform admin center, select the user under <strong>Access &gt; Users</strong>, then select <strong>Manage security roles</strong>. See <a href="https://learn.microsoft.com/en-us/power-platform/admin/assign-security-roles">Assign a security role to a user</a>.</li>
           <li><strong>Share the agent</strong> with the reviewer: in Copilot Studio, open the agent and select <strong>Share</strong>.</li>
-          <li><strong>Share the app:</strong> in Power Apps, select <strong>Apps</strong>, select <strong>Agent Review Center</strong>, select <strong>Share</strong>, and add the reviewer.</li>
+          <li><strong>Share the app:</strong> in Power Apps, select <strong>Apps</strong>, select <strong>Agent Review Center</strong>, select <strong>Share</strong>, and add the reviewer. The first time they open it, Power Apps asks them to allow its connections; they select <strong>Allow</strong>.</li>
         </ol>
 
         <div class="callout">
@@ -692,12 +688,12 @@
                 <td data-label="What it does">The app you use to run reviews and read results.</td>
               </tr>
               <tr>
-                <th scope="row">Copilot Agent Kit Installer (code app)</th>
-                <td data-label="What it does">Included in the solution; not required before opening Agent Review Center.</td>
-              </tr>
-              <tr>
                 <th scope="row">Review Agent Components (cloud flow)</th>
                 <td data-label="What it does">Runs the review, using the Dataverse and Agents connections.</td>
+              </tr>
+              <tr>
+                <th scope="row">Agent Review | Bulk Runtime Analysis (cloud flow)</th>
+                <td data-label="What it does">Runs runtime analysis: reads the agent&rsquo;s conversation transcripts in batches and passes them to the plug-in, using the Dataverse connection.</td>
               </tr>
               <tr>
                 <th scope="row">Global | LogFeatureTelemetry I ARC (cloud flow)</th>
@@ -708,8 +704,16 @@
                 <td data-label="What it does">Processes runtime analysis jobs asynchronously in Dataverse.</td>
               </tr>
               <tr>
-                <th scope="row">Eight Dataverse tables</th>
-                <td data-label="What it does">Store your reviews, snapshots, and results.</td>
+                <th scope="row">PII Analysis, Sentiment Analysis, Custom Prompt Analysis (AI prompts)</th>
+                <td data-label="What it does">Used by <strong>Analyze conversations</strong> on a review result. Running them uses Copilot Credits.</td>
+              </tr>
+              <tr>
+                <th scope="row">ARC - Administrator, ARC - User (security roles)</th>
+                <td data-label="What it does">Roles for Agent Review Center administrators and users.</td>
+              </tr>
+              <tr>
+                <th scope="row">Twelve Dataverse tables</th>
+                <td data-label="What it does">Store your reviews, snapshots, custom rules, conversation analyses, and results.</td>
               </tr>
             </tbody>
           </table>

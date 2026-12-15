@@ -53,9 +53,9 @@ outside your team is your decision. For detailed data-handling questions, ask yo
 
 ### What does the solution install, and which connectors does it use?
 
-Two apps, two cloud flows, a plug-in, eight Dataverse tables, and two connection references — one
-for **Microsoft Dataverse** and one for **Agents**. The one-time setup app also uses the **Power
-Automate Management** connector, so your data policies must allow all three together. See
+One app, three cloud flows, a plug-in, three AI prompts, two security roles, twelve Dataverse
+tables, and two connection references — one for **Microsoft Dataverse** and one for **Agents**.
+Your data policies must allow these two connectors together. See
 [What gets installed](install.md#what-gets-installed) and [Data policies](prerequisites.md#data-policies).
 
 ### Does it collect telemetry?
@@ -94,8 +94,9 @@ recorded. This is why we ask you to [turn it on early](prerequisites.md#turn-on-
 
 ### Do I need to run Copilot Agent Kit Installer first?
 
-No. After importing the managed solution, open **Agent Review Center** directly and use its
-readiness checklist. See [Open Agent Review Center](install.md#4-open-agent-review-center).
+No. Version 20261201.9 and later don't include it. After importing the managed solution, open
+**Agent Review Center** directly and use its readiness checklist. See
+[Open Agent Review Center](install.md#4-open-agent-review-center).
 
 ## Reviews and results
 

@@ -140,7 +140,7 @@
           <p><strong>Before the session:</strong></p>
           <ul class="bullets">
             <li>Turn on transcript recording in the agent&rsquo;s environment as early as you can. It is not retroactive.</li>
-            <li>Ask your admin to work through steps 1 to 3 of the <a href="install.html">installation guide</a>: environment settings, and data policies that allow the three connectors.</li>
+            <li>Ask your admin to work through steps 1 to 3 of the <a href="install.html">installation guide</a>: environment settings, and data policies that allow the two connectors.</li>
             <li>Be ready to talk about the agent&rsquo;s use case, target users, and deployment stage, what success looks like, and your top concerns.</li>
           </ul>
         </div>
@@ -253,21 +253,22 @@
       <details class="faq" id="which-connectors">
         <summary class="faq__question">Which connectors must our data policies allow?</summary>
         <div class="faq__answer">
-          <p>Three, together in the same group: <strong>Microsoft Dataverse</strong>, <strong>Agents</strong>, and <strong>Power Automate Management</strong>. The setup app uses Power Automate Management, and the import fails if it is blocked.</p>
-          <p>If your environment uses advanced connector policies, add all three to the allowed list. See <a href="install.html#data-policies">Data policies and connectors</a> in the installation guide.</p>
+          <p>Two, together in the same group: <strong>Microsoft Dataverse</strong> and <strong>Agents</strong>. Versions before 20261201.9 also needed <strong>Power Automate Management</strong>, for the setup app they included.</p>
+          <p>If your environment uses advanced connector policies, add both to the allowed list. See <a href="install.html#data-policies">Data policies and connectors</a> in the installation guide.</p>
         </div>
       </details>
 
       <details class="faq" id="acp-dlp-blocked-connector">
         <summary class="faq__question">
-          <span class="faq__tag">Error</span> Import fails with <code>AcpDlpPolicyEvaluation</code>: the <code>shared_flowmanagement</code> connector is blocked
+          <span class="faq__tag">Error</span> Import fails with <code>AcpDlpPolicyEvaluation</code>: the <code>shared_flowmanagement</code> connector is blocked (versions before 20261201.9)
         </summary>
         <div class="faq__answer">
           <p class="faq__label">What you see</p>
-          <p>The solution import stops with an error like this one. Your message shows your own policy name, IDs, and timestamps.</p>
+          <p>Importing a version before 20261201.9 stops with an error like this one. Your message shows your own policy name, IDs, and timestamps.</p>
           <pre class="error-message"><code>Solution "Agent Review Center" failed to import: CanvasApp import: FAILURE: Code: AcpDlpPolicyEvaluation Message: The app 'cat_copilotagentkitinstaller_81f96' cannot be saved because one or more connectors it uses 'shared_flowmanagement' are blocked by Advanced Connector Policy (ACP) or Data Policies (DLP) for this environment. Please contact your environment administrator '' to update the policies '&lt;policy name&gt;' to allow the connectors used by this app. Link for the policy wiki ''. Violation details: [PolicyId: &lt;policy ID&gt;, PolicyDisplayName: &lt;policy name&gt;, PolicyType: DLP, PolicySource: , PolicyLastModified: &lt;timestamp&gt;, ViolationType: BlockedConnector, Parameters: [shared_flowmanagement]]. Client Request Id: &lt;request ID&gt;.</code></pre>
 
           <p class="faq__label">How to fix it</p>
+          <p>Import version 20261201.9 or later instead: it doesn&rsquo;t include the setup app or use this connector. To import the older version anyway:</p>
           <ol class="steps--numbered">
             <li class="steps__item">
               <p>In the Power Platform admin center, go to <strong>Security &rarr; Data and privacy &rarr; Data policies</strong>. On older layouts, it's <strong>Policies &rarr; Data policies</strong>.</p>
@@ -312,7 +313,7 @@
               <p><strong>For a single environment:</strong> in the Power Platform admin center, select <strong>Security &gt; Data and privacy &gt; Advanced connector policies</strong>. <strong>For an environment group:</strong> select <strong>Manage &gt; Environment groups</strong>, open the group, and select <strong>Rules &gt; Advanced connector policies</strong>.</p>
             </li>
             <li class="steps__item">
-              <p>Add all three connectors the solution needs: <strong>Microsoft Dataverse</strong>, <strong>Agents</strong>, and <strong>Power Automate Management</strong>. Then select <strong>Save</strong>. For an environment group, also select <strong>Publish rules</strong>.</p>
+              <p>Add both connectors the solution needs: <strong>Microsoft Dataverse</strong> and <strong>Agents</strong>. Then select <strong>Save</strong>. For an environment group, also select <strong>Publish rules</strong>.</p>
             </li>
             <li class="steps__item">
               <p>Wait a few minutes, then retry the import.</p>
@@ -341,7 +342,7 @@
         <summary class="faq__question">The installation fails, or the apps are missing afterward</summary>
         <div class="faq__answer">
           <p>The environment is not ready for code apps, or the solution import did not complete.</p>
-          <p>Confirm that <strong>Enable code apps</strong> is on in the environment, and that you are a <strong>System Administrator</strong> there. See <a href="install.html#configure-environments">Configure the environments</a> in the installation guide. Also check that your data policies allow the <a href="#which-connectors">three connectors</a>.</p>
+          <p>Confirm that <strong>Enable code apps</strong> is on in the environment, and that you are a <strong>System Administrator</strong> there. See <a href="install.html#configure-environments">Configure the environments</a> in the installation guide. Also check that your data policies allow the <a href="#which-connectors">two connectors</a>.</p>
           <p>In Power Apps, select the same environment and retry <strong>Solutions &gt; Import solution</strong> with the <a href="install.html#download">managed solution ZIP</a>.</p>
         </div>
       </details>
@@ -356,7 +357,7 @@
       <details class="faq" id="setup-could-not-complete">
         <summary class="faq__question"><span class="faq__tag">Error</span> The setup app says <q>Setup could not complete</q></summary>
         <div class="faq__answer">
-          <p>You do not need to run <strong>Copilot Agent Kit Installer</strong> before using Agent Review Center. After importing the solution, <a href="install.html#setup-app">open Agent Review Center directly</a>.</p>
+          <p>You do not need <strong>Copilot Agent Kit Installer</strong> to use Agent Review Center, and version 20261201.9 and later don&rsquo;t include it. After importing the solution, <a href="install.html#setup-app">open Agent Review Center directly</a>.</p>
           <p>Use its readiness checklist to check connections and enable required flows. If a check remains blocked, ask the solution owner or a System Administrator for help.</p>
         </div>
       </details>
@@ -471,6 +472,14 @@
         <div class="faq__answer">
           <p>The AI-assisted checks did not run, so their weight was spread across the rest of the review.</p>
           <p>Check connections, flows, and credits in the readiness checklist, then select <strong>Review again</strong>.</p>
+        </div>
+      </details>
+
+      <details class="faq" id="workflow-did-not-run">
+        <summary class="faq__question"><span class="faq__tag">Error</span> <q>The review workflow didn&rsquo;t run</q>, and the score is marked Partial</summary>
+        <div class="faq__answer">
+          <p>For a Copilot Studio agent, the review finished with only its static checks, because the <strong>Review Agent Components</strong> flow didn&rsquo;t run. The message gives the reason: the flow is turned off, it didn&rsquo;t pick up the review within 5 minutes, the environment is out of Copilot Credits, or another error.</p>
+          <p>Check connections, flows, and credits in the readiness checklist, then select <strong>Review again</strong>. In Power Automate, the flow&rsquo;s run history shows the cause.</p>
         </div>
       </details>
 

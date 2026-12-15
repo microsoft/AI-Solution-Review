@@ -34,8 +34,7 @@ In one pull request:
 5. Update the primary ZIP download links, version, and size in `docs/index.html` and
    `docs/install.html`. Preserve the links to the installation guide and repository checksum.
    Do not link customers to Marketplace while its listing is out of date. Installation instructions
-   should open Agent Review Center directly after solution import, without first running
-   Copilot Agent Kit Installer.
+   should open Agent Review Center directly after solution import.
 6. If setup steps, prerequisites, or messages in the app changed, update the
    [guides](../guides/README.md).
 

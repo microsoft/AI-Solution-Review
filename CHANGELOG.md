@@ -4,6 +4,33 @@ New versions of the Agent Review Center managed solution, newest first. Download
 [Releases](https://github.com/microsoft/AI-Solution-Review/releases). To upgrade, see
 [Upgrade to a new version](guides/install.md#upgrade-to-a-new-version).
 
+## 20261201.9
+
+- **File:** `AgentReviewCenter_20261201.9_managed.zip` (2.0 MB)
+- **SHA-256:** `795AD6AE761A04A9A63E6316FFA96ADFF6867D05318D1EA641FEE0272E06A9BE`
+
+Updated the managed solution package to version `20261201.9`. For manual installation or upgrade,
+follow the [install guide](guides/install.md).
+
+- **Connections:** Agent Review Center now uses each person's own Microsoft Dataverse and Agents
+  connections. The first time someone opens it, Power Apps asks them to allow these connections;
+  select **Allow**. This fixes the app not starting after an import without connections.
+- **Setup:** **Set up agent review** in the readiness checklist now connects the Agents connection
+  correctly.
+- **Installer removed:** the Copilot Agent Kit Installer app is no longer included, so data policies
+  no longer need to allow the Power Automate Management connector.
+- **Analyze conversations:** from a review result, run analysis prompts (such as PII and sentiment)
+  on the agent's conversations. This uses Copilot Credits.
+- **When the review workflow can't run:** for Copilot Studio agents, if the workflow is off, doesn't
+  start, or fails, the review now completes with the static checks, is marked **Partial**, and shows
+  the reason. Before, the review failed.
+- **Copilot agents without skills:** agents that have instructions but no skills now get the
+  instruction checks.
+- Fixes to custom rule evidence and to a knowledge source check.
+
+When you upgrade, your reviews and custom rules stay in place. People who already allowed the
+connections aren't asked again.
+
 ## 20261125.2
 
 - **File:** `AgentReviewCenter_20261125.2_managed.zip` (2.0 MB)

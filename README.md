@@ -45,10 +45,10 @@ Platform environment in your own tenant.
 
 | | |
 |---|---|
-| **Latest version** | `20261125.2` — see the [changelog](CHANGELOG.md) |
-| **File** | [`AgentReviewCenter_20261125.2_managed.zip`](AgentReviewCenter_20261125.2_managed.zip) (2.0 MB) |
-| **Download** | [Latest release](https://github.com/microsoft/AI-Solution-Review/releases/latest) · [Direct download](https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261125.2_managed.zip) |
-| **SHA-256** | `2ACFE0435D5BBD67F29A34DB4A49ECE42316929C2877197F36B4B5C4E0938243` |
+| **Latest version** | `20261201.9` — see the [changelog](CHANGELOG.md) |
+| **File** | [`AgentReviewCenter_20261201.9_managed.zip`](AgentReviewCenter_20261201.9_managed.zip) (2.0 MB) |
+| **Download** | [Latest release](https://github.com/microsoft/AI-Solution-Review/releases/latest) · [Direct download](https://github.com/microsoft/AI-Solution-Review/raw/main/AgentReviewCenter_20261201.9_managed.zip) |
+| **SHA-256** | `795AD6AE761A04A9A63E6316FFA96ADFF6867D05318D1EA641FEE0272E06A9BE` |
 
 Import the `.zip` as-is — do not extract it. Get the [prerequisites](guides/prerequisites.md) in
 place first, then follow the [install guide](guides/install.md).
@@ -62,7 +62,7 @@ place first, then follow the [install guide](guides/install.md).
 3. **[Import the solution](guides/install.md#3-import-the-solution)** into the environment that holds
    the agents you want reviewed.
 4. **[Open Agent Review Center directly](guides/install.md#4-open-agent-review-center)** after import.
-   You do not need to run Copilot Agent Kit Installer first.
+   If Power Apps asks you to allow its connections, select **Allow**.
 5. **[Clear the readiness checklist](guides/install.md#5-clear-the-readiness-checklist)** and select
    **Add review**. See [Run a review](guides/run-a-review.md).
 

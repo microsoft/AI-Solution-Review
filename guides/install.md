@@ -40,7 +40,7 @@ Optionally, confirm the file is intact by comparing its hash with the SHA-256 pu
 [README](../README.md#download) and the release notes:
 
 ```powershell
-Get-FileHash .\AgentReviewCenter_20261125.2_managed.zip -Algorithm SHA256
+Get-FileHash .\AgentReviewCenter_20261201.9_managed.zip -Algorithm SHA256
 ```
 
 ## 3. Import the solution
@@ -68,8 +68,7 @@ Center to select its connection and enable the required flows.
 
 ## 4. Open Agent Review Center
 
-After importing the solution, open **Agent Review Center** directly. You do not need to run
-**Copilot Agent Kit Installer** first.
+After importing the solution, open **Agent Review Center** directly.
 
 1. In Power Apps, select **Apps** and open **Agent Review Center**.
 2. If Power Apps asks you to allow its connections, select **Allow**.
@@ -104,7 +103,8 @@ For each person who will run reviews:
    [Roles and permissions](prerequisites.md#roles-and-permissions).
 2. **Share the agent.** In Copilot Studio, open the agent, select **Share**, and add the reviewer.
 3. **Share the app.** In Power Apps, select **Apps**, select **Agent Review Center**, then
-   **Share**, and add the reviewer.
+   **Share**, and add the reviewer. The first time they open it, Power Apps asks them to allow its
+   connections; they select **Allow**.
 4. **Check their licenses** — a Copilot Studio User License and Power Apps Premium coverage. See
    [Licensing](prerequisites.md#licensing).
 
@@ -120,12 +120,14 @@ publisher **PowerCAT** (prefix `cat`).
 | Type | Name | Purpose |
 |---|---|---|
 | Code app | **Agent Review Center** | The app you use to run reviews and read results. |
-| Code app | **Copilot Agent Kit Installer** | Included in the solution; not required before opening Agent Review Center. |
 | Cloud flow | **Review Agent Components** | Runs the review. Uses the Dataverse and Agents connections. |
+| Cloud flow | **Agent Review \| Bulk Runtime Analysis** | Runs runtime analysis: reads the agent's conversation transcripts in batches and passes them to the plug-in. Uses the Dataverse connection. |
 | Cloud flow | **Global \| LogFeatureTelemetry I ARC** | Called by the app when you use a feature (for example, creating or re-running a review). It contains no connectors. |
 | Plug-in | **AgentRuntimeAnalyzer** | Processes runtime analysis jobs asynchronously in Dataverse. |
+| AI prompts | **PII Analysis**, **Sentiment Analysis**, **Custom Prompt Analysis** | Used by **Analyze conversations** on a review result. Running them uses Copilot Credits. |
+| Security roles | **ARC - Administrator**, **ARC - User** | Roles for Agent Review Center administrators and users. |
 | Connection references | **Agent Review Center \| Dataverse**, **Agent Review Tool \| Agents** | See [Data policies](prerequisites.md#data-policies). |
-| Dataverse tables | Agent Review, Agent Review Job, Agent Review Job Item, Architecture Review, Architecture Review Agent, Architecture Review Result, Architecture Review Orchestration Record, Runtime Analysis Job | Store your reviews, snapshots, and results. |
+| Dataverse tables | Agent Review, Agent Review Job, Agent Review Job Item, ARC Custom Rule, Architecture Review, Architecture Review Agent, Architecture Review Result, Architecture Review Orchestration Record, Conversation Analyzer, Conversation Analyzer Prompt, Runtime Analysis Digest, Runtime Analysis Job | Store your reviews, snapshots, custom rules, conversation analyses, and results. |
 
 The solution depends on Copilot Studio being provisioned in the environment.
 

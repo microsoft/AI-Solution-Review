@@ -69,9 +69,9 @@ Keep these ZIP links, version, and size aligned with the repository's
 [download table](../README.md#download), and link there for the SHA-256 checksum.
 Do not link customers to Marketplace while its listing is out of date.
 
-After importing the solution, customers open **Agent Review Center** directly. Do not instruct
-them to run **Copilot Agent Kit Installer** first. Keep installation, upgrade, FAQ, and
-troubleshooting instructions aligned with this flow.
+After importing the solution, customers open **Agent Review Center** directly. Since 20261201.9,
+the solution doesn't include **Copilot Agent Kit Installer** or use the Power Automate Management
+connector. Keep installation, upgrade, FAQ, and troubleshooting instructions aligned with this flow.
 
 ## Dark only, on purpose
 

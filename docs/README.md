@@ -8,7 +8,7 @@ The customer-facing landing page for the Agent Review Program, published with Gi
 
 | Path | What it is |
 |---|---|
-| `index.html` | The landing page: quick navigation, hero (with lifted panels over a sample review), a facts band, *The program and the tool*, *How the program runs* (a four-week rail), *What Agent Review Center is* (a bento of small HTML renderings of sample-review panels), *What you get back* (tabbed screenshots), the overview video, a trust section, what you need to bring, nominate, install summary with the solution download, contact. |
+| `index.html` | The landing page: quick navigation, hero (with lifted panels over a sample review), a facts band, *The method* (the four-question cycle: Where? Why? How to fix? Fixed?), *The program and the tool*, *How the program runs* (a four-week rail), *What Agent Review Center is* (a bento of small HTML renderings of sample-review panels), *What you get back* (tabbed screenshots), the overview video, a trust section, what you need to bring, nominate, install summary with the solution download, contact. |
 | `install.html` | Installation guide: a featured solution ZIP download card followed by nine individually collapsible steps from *Before you start* to *Upgrade or uninstall*. |
 | `faq.html` | FAQ: program, Agent Review Center, installation, transcripts, results, and updates questions, plus frequently encountered setup errors, each collapsible. |
 | `styles.css` | All styling. Fluent-flavoured tokens, forced dark, responsive, reduced-motion and print aware. |

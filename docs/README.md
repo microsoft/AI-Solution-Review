@@ -158,9 +158,9 @@ Do not add other product claims. In particular:
   findings, tenant or policy names, IDs, internal tooling, pipeline counts, or internal processes.
 - **Only verified facts.** Behaviour read from the app's code but not tested live is not published
   as fact.
-- **Data handling.** Say only that Agent Review Center is installed and runs in your own environment,
-  and that reviews and results are stored in Dataverse in that environment. Broader data-handling
-  statements need product and legal sign-off first.
+- **Data handling.** Say only that Agent Review Center is installed and runs in your own environment.
+  Do not say that results are stored in the customer's Dataverse: the program owner confirmed
+  (Dec 2026) that this is not true. Broader data-handling statements need product and legal sign-off first.
 - No pricing, roadmap or outcome figures unless a customer-facing source states them.
 
 The repository is **public**, as is the site. The site's prerequisites must match
